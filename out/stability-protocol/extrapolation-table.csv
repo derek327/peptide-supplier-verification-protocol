@@ -1,0 +1,15 @@
+long_term_months,accelerated_outcome,allowed_shelf_life_months,extrapolated_beyond_data,extrapolation_factor
+3,no_change,6,3,2.0
+3,significant_change,6,3,2.0
+6,no_change,12,6,2.0
+6,significant_change,9,3,1.5
+9,no_change,18,9,2.0
+9,significant_change,12,3,1.33
+12,no_change,24,12,2.0
+12,significant_change,15,3,1.25
+18,no_change,30,12,1.67
+18,significant_change,21,3,1.17
+24,no_change,36,12,1.5
+24,significant_change,27,3,1.12
+36,no_change,48,12,1.33
+36,significant_change,39,3,1.08

@@ -588,6 +588,74 @@ RECORDS = {
         "version": "1.0",
         "dir": "extractables-leachables",
     },
+    "stability-protocol": {
+        "title": (
+            "Stability Protocol Arithmetic for Research Peptides: Timepoint Structure, "
+            "Bracketing Savings, Extrapolation Allowance and the Confidence Bound on Shelf Life"
+        ),
+        "description": (
+            "<p>A computable reference set for reading and designing a stability protocol for a "
+            "lyophilised research peptide. Six tables are provided: first- and zero-order decline "
+            "with t90 and percent remaining at 3&ndash;36 months; tests required for a full versus a "
+            "bracketed design at two to six levels of a factor; matrixing savings at three scheduled "
+            "fractions; the extrapolation allowance as a function of long-term data and accelerated "
+            "outcome; and the one-sided 95&nbsp;% lower bound on shelf life for three assay standard "
+            "deviations and three replication levels. Thirteen fixed decision cases carry computed "
+            "verdicts and reason codes.</p>"
+            "<p>The arithmetic is closed form. First-order decline reaches 90&nbsp;% at "
+            "ln(1/0.9)/k, so 0.10536/k months &mdash; 10.54 months at 0.01/month and 21.07 at "
+            "0.005/month &mdash; while zero-order decline in percentage points per month reaches the "
+            "same point at 10/k. Bracketing removes the middle of a factor range with a saving of "
+            "exactly 1&minus;2/n: 33.3&nbsp;% at three levels, 50.0&nbsp;% at four, 60.0&nbsp;% at "
+            "five, and nothing at all at two. Extrapolation is capped rather than modelled: twelve "
+            "months of clean long-term data allow twenty-four, a significant change under accelerated "
+            "conditions reduces the allowance to three months beyond the data, and a thirty-six month "
+            "claim on twelve months of data exceeds the allowance by twelve months.</p>"
+            "<p>Two findings are quantified rather than asserted. A shelf life stated as a point "
+            "estimate overstates what a study supports: with five timepoints, a 1.0&nbsp;% assay "
+            "standard deviation and single determinations, the one-sided 95&nbsp;% lower bound sits at "
+            "57.5&nbsp;% of the point estimate, and tightening the method from 1.0&nbsp;% to "
+            "0.2&nbsp;% assay SD raises that ratio to 92.0&nbsp;% &mdash; method precision pays before "
+            "replication does. And a specification change moves the period without any change in the "
+            "material: the same first-order rate constant gives 5.13 months to a 5&nbsp;% loss limit "
+            "and 10.54 months to a 10&nbsp;% limit.</p>"
+            "<p>Every value is an exact function of stated inputs; no measured stability result is "
+            "included. Invariants checked before release: 90&nbsp;% remaining at every computed t90, "
+            "the bracketing saving identity across all level counts, matrixing never exceeding the "
+            "full design, extrapolation caps reproduced for all fourteen rows, the confidence bound "
+            "strictly below the point estimate and widening with noise, and all thirteen case "
+            "verdicts matching their declared expectations.</p>"
+            "<p>Stated limits: rate constants, standard deviations and acceptance limits are "
+            "illustrative inputs whose sensitivity the tables quantify but do not measure; the "
+            "extrapolation rule reproduced here is the arithmetic commonly used in pharmaceutical "
+            "submissions and is not a regulatory determination; and no storage condition, handling "
+            "instruction, dose or statement about any biological effect is made or implied.</p>"
+            "<p>CoA review guide and the documentation structure for research supply: "
+            "<a href=\"https://helixgmppeptides.com/coa-guide\">helixgmppeptides.com/coa-guide</a>. "
+            "Manufacturing and quality documentation overview: "
+            "<a href=\"https://helixgmppeptides.com/\">helixgmppeptides.com</a>.</p>"
+        ),
+        "creator": "Helix GMP Peptides",
+        "affiliation": "Helix GMP Peptides (research peptide documentation)",
+        "keywords": [
+            "stability study", "shelf life", "timepoint design", "bracketing", "matrixing",
+            "extrapolation", "degradation kinetics", "confidence bound", "moisture content",
+            "quality documentation", "procurement",
+        ],
+        "related": [
+            {"identifier": "https://helixgmppeptides.com/coa-guide", "relation": "isdocumentedby",
+             "resource_type": {"id": "publication-other"}},
+            {"identifier": "https://helixgmppeptides.com/", "relation": "isdocumentedby",
+             "resource_type": {"id": "publication-other"}},
+        ],
+        "notes": (
+            "All values are computations on stated inputs; see README formulas. Rate constants, "
+            "standard deviations and acceptance limits are illustrative, not measured stability "
+            "data. No regulatory determination is made."
+        ),
+        "version": "1.0",
+        "dir": "stability-protocol",
+    },
 }
 
 

@@ -1,0 +1,191 @@
+{
+  "cases": [
+    {
+      "id": "C01",
+      "desc": "12 months long-term, no change at accelerated, 36 months requested",
+      "long_term_months": 12,
+      "requested_months": 36,
+      "replicates": 3,
+      "has_ci": true,
+      "expected": "reject",
+      "verdict": "reject",
+      "reasons": [
+        "extrapolation_exceeds_allowed_24m"
+      ],
+      "allowed_shelf_life_months": 24,
+      "t90_from_observed_months": null
+    },
+    {
+      "id": "C02",
+      "desc": "12 months long-term, no change at accelerated, 24 months requested",
+      "long_term_months": 12,
+      "requested_months": 24,
+      "replicates": 3,
+      "has_ci": true,
+      "expected": "accept",
+      "verdict": "accept",
+      "reasons": [],
+      "allowed_shelf_life_months": 24,
+      "t90_from_observed_months": null
+    },
+    {
+      "id": "C03",
+      "desc": "6 months long-term, significant change at accelerated, 12 months requested",
+      "long_term_months": 6,
+      "requested_months": 12,
+      "significant_change_accelerated": true,
+      "replicates": 3,
+      "has_ci": true,
+      "expected": "reject",
+      "verdict": "reject",
+      "reasons": [
+        "extrapolation_exceeds_allowed_9m"
+      ],
+      "allowed_shelf_life_months": 9,
+      "t90_from_observed_months": null
+    },
+    {
+      "id": "C04",
+      "desc": "6 months long-term, significant change at accelerated, 9 months requested",
+      "long_term_months": 6,
+      "requested_months": 9,
+      "significant_change_accelerated": true,
+      "replicates": 3,
+      "has_ci": true,
+      "expected": "accept",
+      "verdict": "accept",
+      "reasons": [],
+      "allowed_shelf_life_months": 9,
+      "t90_from_observed_months": null
+    },
+    {
+      "id": "C05",
+      "desc": "3 fill volumes bracketed to min and max, no monotonicity argument",
+      "bracketed_levels": 3,
+      "monotonic_justification": false,
+      "replicates": 3,
+      "has_ci": true,
+      "expected": "reject",
+      "verdict": "reject",
+      "reasons": [
+        "bracketing_without_monotonicity"
+      ],
+      "allowed_shelf_life_months": null,
+      "t90_from_observed_months": null
+    },
+    {
+      "id": "C06",
+      "desc": "3 fill volumes bracketed, monotonicity argued from identical composition",
+      "bracketed_levels": 3,
+      "monotonic_justification": true,
+      "replicates": 3,
+      "has_ci": true,
+      "expected": "accept",
+      "verdict": "accept",
+      "reasons": [],
+      "allowed_shelf_life_months": null,
+      "t90_from_observed_months": null
+    },
+    {
+      "id": "C07",
+      "desc": "matrixed design without full time-zero panel",
+      "matrixed": true,
+      "t0_full_panel": false,
+      "endpoint_full_panel": true,
+      "replicates": 3,
+      "has_ci": true,
+      "expected": "reject",
+      "verdict": "reject",
+      "reasons": [
+        "matrixed_without_full_t0_or_endpoint"
+      ],
+      "allowed_shelf_life_months": null,
+      "t90_from_observed_months": null
+    },
+    {
+      "id": "C08",
+      "desc": "accelerated 40 C data quoted as the shelf life",
+      "accelerated_quoted_as_shelf_life": true,
+      "replicates": 3,
+      "has_ci": true,
+      "expected": "reject",
+      "verdict": "reject",
+      "reasons": [
+        "accelerated_quoted_as_shelf_life"
+      ],
+      "allowed_shelf_life_months": null,
+      "t90_from_observed_months": null
+    },
+    {
+      "id": "C09",
+      "desc": "single determination per timepoint, no confidence bound reported",
+      "replicates": 1,
+      "has_ci": false,
+      "expected": "reject",
+      "verdict": "reject",
+      "reasons": [
+        "no_replicate_no_ci"
+      ],
+      "allowed_shelf_life_months": null,
+      "t90_from_observed_months": null
+    },
+    {
+      "id": "C10",
+      "desc": "mass balance closes to 97.8 % (purity+water+counterion+impurities)",
+      "mass_balance_pct": 97.8,
+      "replicates": 3,
+      "has_ci": true,
+      "expected": "reject",
+      "verdict": "reject",
+      "reasons": [
+        "mass_balance_does_not_close"
+      ],
+      "allowed_shelf_life_months": null,
+      "t90_from_observed_months": null
+    },
+    {
+      "id": "C11",
+      "desc": "24 months data, 4.1 % loss against a 5 % spec",
+      "long_term_months": 24,
+      "observed_loss_pct": 4.1,
+      "spec_loss_pct": 5.0,
+      "replicates": 3,
+      "has_ci": true,
+      "expected": "accept",
+      "verdict": "accept",
+      "reasons": [],
+      "allowed_shelf_life_months": null,
+      "t90_from_observed_months": 29.27
+    },
+    {
+      "id": "C12",
+      "desc": "12 months data, 5.6 % loss against a 5 % spec",
+      "long_term_months": 12,
+      "observed_loss_pct": 5.6,
+      "spec_loss_pct": 5.0,
+      "replicates": 3,
+      "has_ci": true,
+      "expected": "reject",
+      "verdict": "reject",
+      "reasons": [
+        "observed_loss_exceeds_spec"
+      ],
+      "allowed_shelf_life_months": null,
+      "t90_from_observed_months": null
+    },
+    {
+      "id": "C13",
+      "desc": "time-zero release data only, presented as a stability study",
+      "time_zero_only": true,
+      "replicates": 1,
+      "expected": "reject",
+      "verdict": "reject",
+      "reasons": [
+        "no_replicate_no_ci",
+        "time_zero_only"
+      ],
+      "allowed_shelf_life_months": null,
+      "t90_from_observed_months": null
+    }
+  ]
+}
