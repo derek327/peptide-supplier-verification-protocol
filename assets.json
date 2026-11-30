@@ -288,6 +288,20 @@
       ],
       "link_verified": "2026-11-23",
       "link_verified_how": "浏览器抽查记录页：4 条我站锚点（正文 2 + Related works 2），rel 全为空 = dofollow，61 个 <a> 中 nofollow 0；Publisher = Helix GMP Peptides；2026-11-23 批量复抽（20/20）：记录页 4 条我站锚点、rel 全 null、全页 nofollow=0、Publisher 行在场"
+    },
+    {
+      "kind": "zenodo",
+      "name": "W14 stability protocol arithmetic",
+      "record_id": "24669238",
+      "url": "https://zenodo.org/records/24669238",
+      "doi": "10.5281/zenodo.24669238",
+      "published": "2026-11-30",
+      "targets": [
+        "https://helixgmppeptides.com/coa-guide",
+        "https://helixgmppeptides.com/"
+      ],
+      "link_verified": "2026-11-30",
+      "link_verified_how": "浏览器抽查记录页：4 条我站锚点（正文 description 2 条 + Related works 2 条 Is documented by），rel 全为 null = dofollow，全页 67 个 <a> 中 nofollow 计数 0；Publisher = Helix GMP Peptides；8 个文件在档（README/degradation-kinetics.csv/bracketing-savings.csv/matrixing-savings.csv/extrapolation-table.csv/shelf-life-confidence.csv/stability-cases.json/stability_math.py）。注意：抽查当天两目标页返回 502（158 源站整体故障），页面存在性此前 W10 已验证 200，本周无法复测"
     }
   ]
 }
