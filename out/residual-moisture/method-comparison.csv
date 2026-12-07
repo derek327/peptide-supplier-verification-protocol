@@ -1,0 +1,6 @@
+method,measures,typical_range,sample_mg,strength,blind_spot
+volumetric KF,water only (iodine stoichiometry),0.1 - 100 %,20 - 600,absolute water mass from titrant volume,aldehyde/ketone interference; sample insolubility
+coulometric KF,water only (Faraday charge),0.001 - 5 %,1 - 200,"ug-level absolute water, no titer drift",cell capacity; high-moisture samples overload
+loss on drying (LOD),all volatiles at the drying temperature,0.1 - 20 %,500 - 2000,"simple, no reagent chemistry",residual solvents and bound solvent counted as water
+thermogravimetry (TGA),mass loss versus temperature,0.05 - 20 %,5 - 20,separates loosely and tightly bound fractions,step assignment is interpretive; small samples
+near-infrared (NIR),water by calibration model,0.2 - 10 %,non-destructive,"no sample preparation, whole-vial screening",model depends on the product and vial geometry

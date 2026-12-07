@@ -1,0 +1,120 @@
+{
+  "cases": [
+    {
+      "id": "C01",
+      "question": "Supplier A: 98.0 % purity, 6.0 % water. Supplier B: 94.0 % purity, 1.0 % water. Both 10 mg vials, same counterion. Which vial holds more peptide?",
+      "inputs": {
+        "A_peptide_mg": 7.693,
+        "B_peptide_mg": 7.849
+      },
+      "expected": "B",
+      "reason": "purity compares peak area; water and counterion decide mass of peptide"
+    },
+    {
+      "id": "C02",
+      "question": "A 37.5 mg sample at 8.0 % water is weighed open on the bench and picks up 0.5 mg of water before the titration. Compare that shift with the instrument uncertainty.",
+      "inputs": {
+        "instrument_pp": 0.112,
+        "handling_pp": 1.3333,
+        "ratio": 11.9
+      },
+      "expected": "handling_dominates",
+      "reason": "half a milligram on a small sample outweighs titer, burette and drift together"
+    },
+    {
+      "id": "C03",
+      "question": "Specification: water not more than 5.0 %. LOD at 105 C reads 6.2 %, KF reads 4.8 %. Residual ethanol is declared at 0.9 %.",
+      "inputs": {
+        "lod": 6.2,
+        "kf": 4.8,
+        "gap_pp": 1.4
+      },
+      "expected": "pass_on_kf",
+      "reason": "LOD counts every volatile; only the water-specific method answers a water spec"
+    },
+    {
+      "id": "C04",
+      "question": "A 6R vial holds 10 mg of powder at 5.0 % water and a 1.2 g butyl stopper at 0.8 % water. Which component carries more water?",
+      "inputs": {
+        "powder_mg": 0.5,
+        "stopper_mg": 9.6,
+        "ratio": 19.2
+      },
+      "expected": "stopper",
+      "reason": "the elastomer is a reservoir an order of magnitude larger than the powder"
+    },
+    {
+      "id": "C05",
+      "question": "Same vial: 2.0 mL headspace at 25 C, powder water 0.5 mg. How much water can the headspace hold at saturation, and what would that cost the powder?",
+      "inputs": {
+        "headspace_saturated_mg": 0.046,
+        "pct_of_powder_water": 9.2
+      },
+      "expected": "absolute_small_relative_visible",
+      "reason": "46 ug cannot dry a vial, but at a 10 mg fill it is not negligible in share"
+    },
+    {
+      "id": "C06",
+      "question": "Specification 5.0 % maximum. Measured 5.35 % from a 60 mg sample at a 2.000 mg/mL titer standardised to 1.0 %. Is the result beyond the limit?",
+      "inputs": {
+        "measured": 5.35,
+        "expanded_u_pp": 0.148,
+        "lower_bound": 5.202
+      },
+      "expected": "fail_beyond_uncertainty",
+      "reason": "a 0.35 point excess is larger than the whole method budget, so retesting changes nothing"
+    },
+    {
+      "id": "C11",
+      "question": "Same 5.35 % reading and same sample, but the titer is only known to 5.0 % (restandardised monthly, bottle in use). Is the result beyond the limit?",
+      "inputs": {
+        "expanded_u_pp": 0.545,
+        "lower_bound": 4.805,
+        "upper_bound": 5.895
+      },
+      "expected": "indeterminate",
+      "reason": "an unstandardised titrant widens the interval past the limit; standardise, do not retest"
+    },
+    {
+      "id": "C07",
+      "question": "At 0.5 % water and at 8.0 % water, how many water molecules are present per peptide molecule (MW 1200, 85 % peptide by mass)?",
+      "inputs": {
+        "per_peptide_at_0p5": 0.392,
+        "per_peptide_at_8": 6.269,
+        "ratio": 16.0
+      },
+      "expected": "below_one_versus_several",
+      "reason": "water is never scarce in molar terms except at the low end of the range"
+    },
+    {
+      "id": "C08",
+      "question": "Convert 82.81 % as-is content at 0 % water and the same product at 8.0 % water to a dried basis. Is the dried-basis number identical?",
+      "inputs": {
+        "dried_at_0": 82.81,
+        "dried_at_8": 81.489
+      },
+      "expected": "not_identical",
+      "reason": "removing water rescales the counterion share, so the dried basis is not water-free as-is"
+    },
+    {
+      "id": "C09",
+      "question": "With the illustrative GAB parameters in this pack, what water activity corresponds to a dry-basis moisture of 3.26 %?",
+      "inputs": {
+        "aw": 0.149
+      },
+      "expected": "about_a_third",
+      "reason": "moisture per cent and water activity are different scales joined by the isotherm"
+    },
+    {
+      "id": "C10",
+      "question": "Two suppliers report 4.0 % 'moisture'. One used KF, one used LOD with 1.1 % ethanol and 0.2 % acetonitrile declared. What is the water-equivalent difference?",
+      "inputs": {
+        "kf_water_pct": 4.0,
+        "lod_implied_water_pct": 2.7,
+        "gap_pp": 1.3
+      },
+      "expected": "kf_not_comparable_to_lod",
+      "reason": "a volatile-inclusive number cannot be compared with a water-specific number"
+    }
+  ]
+}

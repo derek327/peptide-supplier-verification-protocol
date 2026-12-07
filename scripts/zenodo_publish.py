@@ -656,6 +656,83 @@ RECORDS = {
         "version": "1.0",
         "dir": "stability-protocol",
     },
+    "residual-moisture": {
+        "title": (
+            "Residual Moisture in Lyophilised Research Peptides: Karl Fischer Sample Budget, "
+            "Content Basis Conversion, Water Molarity and the Closure as Water Reservoir"
+        ),
+        "description": (
+            "<p>A computable reference set for reading a water-content figure on a research "
+            "peptide certificate of analysis. Nine files: a volumetric Karl Fischer sample "
+            "budget with a four-term uncertainty decomposition; coulometric sample sizing "
+            "against a 100&ndash;1000&nbsp;&micro;g water band; a content-basis conversion "
+            "table (as-is versus dried); water molarity and molecules-per-peptide; an "
+            "illustrative GAB sorption isotherm; a headspace-versus-closure water budget; a "
+            "method comparison covering five techniques; eleven fixed decision cases; and a "
+            "self-testing calculator.</p>"
+            "<p>The arithmetic is closed form. A 3.000&nbsp;mg water target at a "
+            "2.000&nbsp;mg/mL titrant reads 1.500&nbsp;mL at every level, so the sample runs "
+            "from 600&nbsp;mg at 0.5&nbsp;% water to 37.5&nbsp;mg at 8.0&nbsp;%. The combined "
+            "relative uncertainty stays at 1.37&ndash;1.40&nbsp;%, which is 0.0069 percentage "
+            "points at the dry end and 0.112 points at the wet end, and the titrant "
+            "certificate is the largest single term &mdash; 1.0&nbsp;% against 0.667&nbsp;% "
+            "for the burette and for drift, and 0.017&ndash;0.267&nbsp;% for the balance. "
+            "Coulometric sizing inverts the trade-off: the 1.25&nbsp;mg sample needed at "
+            "8.0&nbsp;% water carries 8.0 percentage points of weighing error on a 0.1&nbsp;mg "
+            "balance, so high-moisture powders belong on the volumetric method.</p>"
+            "<p>Two findings are quantified rather than asserted. First, per cent moisture and "
+            "peptide per vial are different quantities: holding purity at 98.0&nbsp;%, "
+            "counterion at 15.0&nbsp;% and residuals at 0.5&nbsp;%, water from 0 to "
+            "10&nbsp;% takes net peptide from 82.81 to 73.01&nbsp;% of the powder and a "
+            "10&nbsp;mg label from 8.281 to 7.301&nbsp;mg of peptide, while the dried basis "
+            "moves only from 82.81 to 81.12&nbsp;% because removing water rescales the "
+            "counterion share to 16.67&nbsp;%. A 94&nbsp;% material at 1&nbsp;% water can "
+            "carry more peptide per vial than a 98&nbsp;% material at 6&nbsp;%. Second, the "
+            "closure dominates the water budget: a 2&nbsp;mL headspace at 25&nbsp;&deg;C holds "
+            "at most 46&nbsp;&micro;g of water, while a 1.2&nbsp;g butyl stopper at "
+            "0.8&nbsp;% water carries 9.6&nbsp;mg &mdash; 19.2 times the water in a 10&nbsp;mg "
+            "fill at 5&nbsp;% moisture.</p>"
+            "<p>Every value is an exact function of stated inputs; no measured moisture result "
+            "is included. Invariants checked before release: sample-mass and titrant-volume "
+            "identities, combined uncertainty bounded by its largest term and by their sum, a "
+            "tighter titrant certificate lowering uncertainty at every level, net peptide "
+            "falling strictly as water rises with the dried basis damping the shift, GAB "
+            "inversion round-trips, headspace share falling as moisture rises, and all eleven "
+            "case verdicts matching their declared expectations.</p>"
+            "<p>Stated limits: the GAB parameters, counterion fraction, residual fraction, "
+            "peptide molecular weight and the 5.0&nbsp;% example limit are illustrative inputs "
+            "chosen to make the arithmetic concrete; rate behaviour in the solid state is not "
+            "modelled and the stoichiometry implies no rate law; and no storage instruction, "
+            "handling instruction, regulatory determination or statement about any biological "
+            "effect is made or implied.</p>"
+            "<p>Manufacturing, OEM and documentation services for research peptide supply: "
+            "<a href=\"https://helixpeptideoem.com/services\">helixpeptideoem.com/services</a>. "
+            "The OEM documentation checklist used for a launch SKU: "
+            "<a href=\"https://helixpeptideoem.com/blog/documentation-checklist-launch-research-peptide-brand-oem-metabolic-skus\">"
+            "OEM documentation checklist</a>.</p>"
+        ),
+        "creator": "Helix Peptide OEM",
+        "affiliation": "Helix Peptide OEM (research peptide documentation)",
+        "keywords": [
+            "residual moisture", "Karl Fischer titration", "water content", "water activity",
+            "loss on drying", "lyophilisation", "peptide content", "counterion", "stopper",
+            "container closure", "quality documentation", "procurement",
+        ],
+        "related": [
+            {"identifier": "https://helixpeptideoem.com/services", "relation": "isdocumentedby",
+             "resource_type": {"id": "publication-other"}},
+            {"identifier": "https://helixpeptideoem.com/blog/documentation-checklist-launch-research-peptide-brand-oem-metabolic-skus",
+             "relation": "isdocumentedby",
+             "resource_type": {"id": "publication-other"}},
+        ],
+        "notes": (
+            "All values are computations on stated inputs; see README formulas. GAB parameters, "
+            "counterion and residual fractions and the example limit are illustrative, not "
+            "measured data. No regulatory determination is made."
+        ),
+        "version": "1.0",
+        "dir": "residual-moisture",
+    },
 }
 
 
