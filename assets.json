@@ -3,6 +3,20 @@
   "assets": [
     {
       "kind": "zenodo",
+      "name": "W15 residual moisture in lyophilised peptides",
+      "record_id": "24913336",
+      "url": "https://zenodo.org/records/24913336",
+      "doi": "10.5281/zenodo.24913336",
+      "published": "2026-12-07",
+      "targets": [
+        "https://helixpeptideoem.com/services",
+        "https://helixpeptideoem.com/blog/documentation-checklist-launch-research-peptide-brand-oem-metabolic-skus"
+      ],
+      "link_verified": "2026-12-07",
+      "link_verified_how": "浏览器抽查记录页：4 条我站锚点（正文 description 2 条 + Related works 2 条 Is documented by），rel 全为 null = dofollow，全页 73 个 <a> 中 nofollow 计数 0；Publisher = Helix Peptide OEM；10 个文件在档（README/7 CSV/moisture-cases.json/moisture_math.py）；doi.org 与 DataCite 发布后即刻 200（related=3、type=Dataset）"
+    },
+    {
+      "kind": "zenodo",
       "name": "W13 extractables & leachables from container closure",
       "record_id": "24453259",
       "url": "https://zenodo.org/records/24453259",
