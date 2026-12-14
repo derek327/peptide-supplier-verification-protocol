@@ -1,0 +1,220 @@
+{
+  "note": "Deterministic cycle-review cases; every computed value is reproducible from freeze_dry_math.py.",
+  "cases": [
+    {
+      "id": "FD-01",
+      "kind": "cycle_time",
+      "inputs": {
+        "fill_mL": 3.0,
+        "solids_pct": 2.0,
+        "vial": "10R",
+        "kv": 20,
+        "delta_t": 10,
+        "claimed_hours": 18.0
+      },
+      "expected": "heat_budget_inconsistent",
+      "computed": {
+        "hours": 33.74,
+        "power_w": 0.06927,
+        "verdict": "heat_budget_inconsistent"
+      },
+      "matches": true
+    },
+    {
+      "id": "FD-02",
+      "kind": "chamber_pressure",
+      "inputs": {
+        "t_ice_c": -35,
+        "set_mbar": 0.05
+      },
+      "expected": "choked_no_gain",
+      "computed": {
+        "band_low": 0.0671,
+        "band_high": 0.1342,
+        "verdict": "choked_no_gain"
+      },
+      "matches": true
+    },
+    {
+      "id": "FD-03",
+      "kind": "collapse",
+      "inputs": {
+        "tc_c": -30,
+        "t_shelf_c": -23,
+        "delta_t": 10
+      },
+      "expected": "pass",
+      "computed": {
+        "t_shelf_c": -23,
+        "t_product_c": -33,
+        "tc_c": -30,
+        "margin_k": 3,
+        "verdict": "pass"
+      },
+      "matches": true
+    },
+    {
+      "id": "FD-04",
+      "kind": "collapse",
+      "inputs": {
+        "tc_c": -30,
+        "t_shelf_c": -23,
+        "delta_t": 10,
+        "edge_delta_t": 3
+      },
+      "expected": "edge_risk",
+      "computed": {
+        "t_shelf_c": -23,
+        "t_product_c": -33,
+        "tc_c": -30,
+        "margin_k": 3,
+        "verdict": "edge_risk",
+        "edge_margin_k": 0
+      },
+      "matches": true
+    },
+    {
+      "id": "FD-05",
+      "kind": "fill",
+      "inputs": {
+        "fill_mL": 5.0,
+        "vial": "2R"
+      },
+      "expected": "overfill",
+      "computed": {
+        "vial": "2R",
+        "base_area_cm2": 1.5394,
+        "fill_mL": 5.0,
+        "fill_height_mm": 32.48,
+        "fill_pct_of_body": 101.5,
+        "ice_volume_cm3": 5.3969,
+        "ice_thickness_mm": 35.06,
+        "water_g": 4.949,
+        "energy_J": 14025.5,
+        "verdict": "overfill"
+      },
+      "matches": true
+    },
+    {
+      "id": "FD-06",
+      "kind": "residual_water",
+      "inputs": {
+        "water_pct": 4.5,
+        "spec_pct": 3.0
+      },
+      "expected": "fail",
+      "computed": {
+        "water_pct": 4.5,
+        "spec_pct": 3.0,
+        "verdict": "fail"
+      },
+      "matches": true
+    },
+    {
+      "id": "FD-07",
+      "kind": "secondary_time",
+      "inputs": {
+        "w0": 8.0,
+        "weq": 1.2,
+        "k": 0.2,
+        "hours": 1.0,
+        "spec_pct": 3.0
+      },
+      "expected": "fail",
+      "computed": {
+        "water_pct": 6.767,
+        "spec_pct": 3.0,
+        "verdict": "fail"
+      },
+      "matches": true
+    },
+    {
+      "id": "FD-08",
+      "kind": "anneal",
+      "inputs": {
+        "tg_prime_c": -32,
+        "tm_c": -13,
+        "hold_c": -40
+      },
+      "expected": "outside_window",
+      "computed": {
+        "tg_prime_c": -32,
+        "tm_c": -13,
+        "window_k": 19,
+        "setpoint_c": -22.5,
+        "verdict": "outside_window",
+        "hold_c": -40
+      },
+      "matches": true
+    },
+    {
+      "id": "FD-09",
+      "kind": "condenser",
+      "inputs": {
+        "t_ice_c": -35,
+        "t_cond_c": -40
+      },
+      "expected": "marginal",
+      "computed": {
+        "p_ice_mbar": 0.2237,
+        "p_cond_mbar": 0.1285,
+        "dp_mbar": 0.0952,
+        "dp_fraction_of_p_ice": 0.4256,
+        "condenser_capacity": "marginal",
+        "verdict": "marginal"
+      },
+      "matches": true
+    },
+    {
+      "id": "FD-10",
+      "kind": "chamber_pressure",
+      "inputs": {
+        "t_ice_c": -30,
+        "set_mbar": 0.15
+      },
+      "expected": "in_band",
+      "computed": {
+        "band_low": 0.1143,
+        "band_high": 0.2285,
+        "verdict": "in_band"
+      },
+      "matches": true
+    },
+    {
+      "id": "FD-11",
+      "kind": "batch",
+      "inputs": {
+        "n_vials": 1000,
+        "water_g": 2.9694,
+        "hours": 24.0,
+        "shelf_power_w": 3000
+      },
+      "expected": "plausible",
+      "computed": {
+        "water_kg": 2.9694,
+        "energy_MJ": 8.415,
+        "avg_power_w": 97.4,
+        "verdict": "plausible"
+      },
+      "matches": true
+    },
+    {
+      "id": "FD-12",
+      "kind": "secondary_time",
+      "inputs": {
+        "w0": 8.0,
+        "weq": 1.2,
+        "k": 0.6,
+        "hours": 5.0,
+        "spec_pct": 3.0
+      },
+      "expected": "pass",
+      "computed": {
+        "water_pct": 1.539,
+        "spec_pct": 3.0,
+        "verdict": "pass"
+      },
+      "matches": true
+    }
+  ]
+}
