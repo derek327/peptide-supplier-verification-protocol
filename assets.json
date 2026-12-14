@@ -3,6 +3,20 @@
   "assets": [
     {
       "kind": "zenodo",
+      "name": "W16 freeze-drying cycle arithmetic",
+      "record_id": "25174544",
+      "url": "https://zenodo.org/records/25174544",
+      "doi": "10.5281/zenodo.25174544",
+      "published": "2026-12-14",
+      "targets": [
+        "https://helixpeptidesupply.com/catalog",
+        "https://helixpeptidesupply.com/blog/peptide-distributor-metabolic-catalog-coa-red-flags"
+      ],
+      "link_verified": "2026-12-14",
+      "link_verified_how": "浏览器抽查记录页：4 条我站锚点（正文 description 2 条 + Related works 2 条 Is documented by），rel 全为 null = dofollow，全页 71 个 <a> 中 nofollow 计数 0；Publisher = Helix Peptide Supply；9 文件在档（README/7 CSV/cases JSON）；doi.org 与 DataCite 发布后即刻 200（related=2 外链+概念 DOI、type=Dataset）"
+    },
+    {
+      "kind": "zenodo",
       "name": "W15 residual moisture in lyophilised peptides",
       "record_id": "24913336",
       "url": "https://zenodo.org/records/24913336",
