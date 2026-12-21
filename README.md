@@ -33,6 +33,8 @@ documentation-first procurement standard.
 - `docs/extractables-leachables-container-closure.md` — reading a container-closure E&L figure: surface-to-volume geometry, surface load to per-day exposure, why a first extract is a fraction of the total, migration kinetics over shelf life, and how the Arrhenius factor depends on the activation-energy assumption
 - `docs/stability-protocol-design.md` — reading a stability protocol: five inputs behind a shelf life, timepoint structure, bracketing saving 1−2/n and its monotonicity debt, matrixing limits, capped extrapolation, and the confidence bound that sits well below the point estimate
 - `docs/residual-moisture-notes.md` — reading a water-content figure: what five methods actually measure, the Karl Fischer sample budget where the titrant dominates, why a coulometric sample at 8 % water carries 8 points of weighing error, as-is versus dried basis, water in molar terms, and why the closure rather than the headspace is the water reservoir
+- `docs/freeze-drying-cycle-audit.md` — reading a freeze-drying cycle claim: water load and sublimation energy, fill height versus ice thickness, the heat-transfer ceiling that sets the schedule, the useful chamber-pressure band, collapse margin, and secondary-drying kinetics
+- `docs/label-carton-coa-reconciliation.md` — reconciling the vial label, carton label and CoA: label claim basis, overfill arithmetic at a fill tolerance, GTIN-14 check digits, GS1 element strings (fixed versus variable length, FNC1), expiry-date conventions and the nineteen-check severity matrix
 - `scripts/coa_checklist.py` — CLI checklist that scores a CoA against a research-grade acceptance baseline (purity threshold, lot match, identity method, method statement)
 - `scripts/reconstitution_calc.py` — buffer capacity, ionic strength, osmolarity and reconstitution-volume calculator with `--selftest`
 - `scripts/solubility_screen.py` — buffer-adequacy, mass-budget and plate-reading engine with `--selftest`
@@ -40,6 +42,8 @@ documentation-first procurement standard.
 - `scripts/el_math.py` — container geometry (S/V), surface load to per-day exposure, sequential-extraction totals, first-order migration and Arrhenius factors, with a ten-case decision engine and `--selftest`
 - `scripts/stability_math.py` — t90 for first- and zero-order decline, bracketing savings, extrapolation allowance, and a confidence-bounded shelf life from raw timepoints, with `--selftest`
 - `scripts/build_moisture_datasets.py` / `out/residual-moisture/moisture_math.py` — build the residual-moisture pack under invariant assertions, and recompute any single figure (`--selftest`, 22 checks)
+- `scripts/label_math.py` / `out/labeling-reconciliation/label_check.py` — GTIN-14 check digit, GS1 element-string parser, YYMMDD and shelf-life date arithmetic, fill/overfill arithmetic and the three-document reconciliation engine (`--selftest`, 60 checks; CLI `--gtin`, `--fill`, `--expiry`)
+- `scripts/build_labeling_datasets.py` — build the labeling-reconciliation pack (7 CSV, 16 decision cases, README) from `label_math.py`
 
 ```bash
 python3 scripts/coa_checklist.py --json coa.json   # exit 0 pass / 1 review / 2 fail

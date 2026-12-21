@@ -733,6 +733,126 @@ RECORDS = {
         "version": "1.0",
         "dir": "residual-moisture",
     },
+    "freeze-drying-cycle": {
+        "title": "Freeze-Drying Cycle Arithmetic for Peptide Procurement Review: Water Load, Heat Ceiling and Collapse Margin",
+        "description": (
+            "<p>A deterministic calculation pack for auditing a lyophilisation cycle claim "
+            "without access to the machine. Given fill volume, solids load, nominal vial geometry "
+            "and shelf/condenser temperatures, every value is closed-form: the water load and "
+            "sublimation energy (3 mL at 2 % solids = 2.9694 g water and 8.42 kJ per vial; "
+            "2.97 kg water and 8.42 MJ per 1000-vial batch, 281 W/m&sup2; of shelf area), the ice "
+            "thickness that follows from fill geometry (8.66 mm of liquid but 9.35 mm of ice in a "
+            "10R vial), the heat-transfer ceiling Q = K_v&middot;A&middot;&Delta;T (the same fill spans "
+            "11.25 to 135 h across K_v 10-40 W/m&sup2;K and &Delta;T 5-15 K), the useful chamber-pressure "
+            "band (30-60 % of P_ice, so 0.05 mbar is below the choked-flow bound at an ice temperature "
+            "of &minus;30 &deg;C), the condenser driving force as a fraction of P_ice, and the "
+            "first-order secondary-drying curve with its Tg margin.</p>"
+            "<p>Eight data files and one self-testing calculator accompany the note: water-load and "
+            "batch energy budgets, vial geometry and ice thickness, the heat-input table, condenser "
+            "driving force, chamber-pressure bands, collapse-margin shelf setpoints, secondary-drying "
+            "kinetics, and twelve review cases with computed verdicts. The calculator runs 38 "
+            "assertions covering the mass balance, geometry, vapour-pressure interpolation and every "
+            "case verdict.</p>"
+            "<p>The note also states the boundary plainly: values are arithmetic examples, not a "
+            "substitute for DSC or freeze-drying-microscopy characterisation of Tc and Tg', nor for a "
+            "validated cycle. No regulatory, release or clinical determination is made.</p>"
+            "<p>Bulk catalog and vial-format documentation: "
+            "<a href=\"https://helixpeptidesupply.com/catalog\">helixpeptidesupply.com/catalog</a>. "
+            "A worked CoA review where cake appearance and moisture results are read against "
+            "supplier claims: "
+            "<a href=\"https://helixpeptidesupply.com/blog/peptide-distributor-metabolic-catalog-coa-red-flags\">helixpeptidesupply.com/blog/peptide-distributor-metabolic-catalog-coa-red-flags</a>.</p>"
+        ),
+        "creator": "Helix Peptide Supply",
+        "affiliation": "Helix Peptide Supply (laboratory reagents)",
+        "keywords": [
+            "freeze drying", "lyophilisation", "primary drying", "residual moisture",
+            "collapse temperature", "process validation", "peptide procurement", "vial geometry",
+        ],
+        "related": [
+            {"identifier": "https://helixpeptidesupply.com/catalog", "relation": "isdocumentedby",
+             "resource_type": {"id": "publication-other"}},
+            {"identifier": "https://helixpeptidesupply.com/blog/peptide-distributor-metabolic-catalog-coa-red-flags",
+             "relation": "isdocumentedby", "resource_type": {"id": "publication-other"}},
+        ],
+        "notes": ("Vial dimensions are nominal; ice density 0.917 g/cm3 and sublimation enthalpy "
+                  "2834 J/g are the only external constants. Tg plasticisation (6.5 K per 1 % water) "
+                  "is illustrative and labelled as such."),
+        "version": "1.0",
+        "dir": "freeze-drying-process",
+    },
+    "labeling-reconciliation": {
+        "title": (
+            "Vial Label, Carton Label and CoA Reconciliation for Research Peptides: Claim Basis, "
+            "Overfill Arithmetic, GTIN-14 Check Digits, GS1 Element Strings and Expiry Conventions"
+        ),
+        "description": (
+            "<p>A deterministic reference set for reconciling the three documents that describe one "
+            "research peptide vial: the vial label, the carton label and the certificate of analysis. "
+            "Ten files: a claim-by-content fill and overfill table (claim 5&ndash;30&nbsp;mg &times; "
+            "net content 1.00&ndash;0.75 at a 3&nbsp;% fill tolerance); a claim-basis conversion "
+            "table showing the powder needed for a peptide claim and the reading gap when the same "
+            "number is read as as-is powder; a declared-fill margin table against a 10&nbsp;mg claim; "
+            "ten GTIN-14 bodies with computed check digit and a single-digit tamper row; an "
+            "eleven-row GS1 Application Identifier table (fixed versus variable length, FNC1 "
+            "termination); production date &times; shelf-life month tables under the month-end and "
+            "same-day conventions; a nineteen-check reconciliation matrix with blocking and query "
+            "severities; sixteen fixed decision cases with computed verdicts; a self-testing "
+            "calculator; and a README.</p>"
+            "<p>The arithmetic is closed form. A 10&nbsp;mg peptide claim at 85&nbsp;% net content "
+            "needs 11.7647&nbsp;mg of powder with no tolerance and 12.1286&nbsp;mg once a 3&nbsp;% "
+            "fill tolerance must be covered at the low bound, an overfill of 21.29&nbsp;%; filled at "
+            "10.5&nbsp;mg the low bound is 8.657&nbsp;mg, and at 12.00&nbsp;mg it is 9.894&nbsp;mg, "
+            "so the pass line sits at 12.1286&nbsp;mg. Read as powder instead, the same 10&nbsp;mg "
+            "vial carries 8.50&nbsp;mg of peptide, a 15&nbsp;% gap. The GTIN-14 check digit is "
+            "GS1 mod-10 with alternating weights 3 and 1 from the leftmost of the thirteen data "
+            "digits: body 0001234560001 carries check digit 2, and changing the last data digit "
+            "makes the printed code invalid. Variable-length AIs (10, 21) require the FNC1 "
+            "separator: without it, lot L2412A followed by serial SN000123 decodes as one AI 10 "
+            "value L2412A21SN000123. In the date fields a day of 00 means the last day of the month "
+            "(260100 = 31 January 2026), and expiry is bounded by production plus shelf life: "
+            "production 2024-01-15 with 24 months gives 260131 by the month-end convention and "
+            "260115 by the same-day convention, a 16-day difference.</p>"
+            "<p>Every value is an exact function of stated inputs; no measured or fitted data is "
+            "included. Invariants checked before release: the required fill delivers the claim "
+            "exactly at the low bound, overfill rises with tolerance and falls with content, the "
+            "tampered GTIN fails validation while its body still computes, the FNC1 element string "
+            "parses to four AIs and the unseparated form merges lot and serial, DD=00 resolves to "
+            "month ends including leap February, the month-end expiry is never earlier than the "
+            "same-day reading, and all sixteen case verdicts match their declared expectations "
+            "(60 self-test checks).</p>"
+            "<p>Stated limits: the supplier documents compared are illustrative inputs, the GTIN "
+            "prefixes are synthetic sequences, and tolerances, content values and shelf lives are "
+            "example inputs whose sensitivity the tables quantify but do not measure. Passing every "
+            "check means the three documents are internally consistent; it does not establish that "
+            "the material matches them. Nothing here is a handling instruction, a storage "
+            "instruction, a dose or a statement about any biological effect.</p>"
+            "<p>Documentation structure and the review workflow this reconciliation supports: "
+            "<a href=\"https://gethelixpeptide.com/quality\">gethelixpeptide.com/quality</a>. "
+            "Why the lot identifier is the unit of traceability: "
+            "<a href=\"https://gethelixpeptide.com/news/lot-traceability-beats-anonymous-rankings\">"
+            "gethelixpeptide.com/news/lot-traceability-beats-anonymous-rankings</a>.</p>"
+        ),
+        "creator": "Helix Peptide Research",
+        "affiliation": "Helix Peptide Research (research peptide documentation)",
+        "keywords": [
+            "label reconciliation", "certificate of analysis", "GTIN-14", "GS1 application identifiers",
+            "check digit", "fill tolerance", "overfill", "expiry date", "shelf life",
+            "lot number", "quality documentation", "procurement",
+        ],
+        "related": [
+            {"identifier": "https://gethelixpeptide.com/quality", "relation": "isdocumentedby",
+             "resource_type": {"id": "publication-other"}},
+            {"identifier": "https://gethelixpeptide.com/news/lot-traceability-beats-anonymous-rankings",
+             "relation": "isdocumentedby",
+             "resource_type": {"id": "publication-other"}},
+        ],
+        "notes": (
+            "All values are computations on stated inputs; see README formulas. Supplier documents "
+            "are illustrative, GTIN prefixes are synthetic, and no measured result is included."
+        ),
+        "version": "1.0",
+        "dir": "labeling-reconciliation",
+    },
 }
 
 

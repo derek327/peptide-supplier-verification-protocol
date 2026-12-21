@@ -1,0 +1,12 @@
+ai,name,length_mode,fixed_len,max_len,meaning,example_element,parsing_note
+00,SSCC,fixed,18,18,"Serial Shipping Container Code (logistics unit, not a retail unit)",00312345678901234567,"18 digits after AI 00; a unit-level 2D code carries 01, not 00"
+01,GTIN,fixed,14,14,"trade item identifier, 14 digits including check digit",0100012345600012,must be 14 digits; 12-digit UPC is padded with two leading zeros
+10,BATCH/LOT,variable,,20,"lot or batch number, up to 20 characters",10L2412A,variable length: without FNC1 it swallows the next AI
+11,PROD DATE,fixed,6,6,"production date, YYMMDD",11240115,not an expiry; DD=00 means last day of month
+15,BEST BEFORE,fixed,6,6,"best-before date, YYMMDD",15260131,alternative date field; do not read it as 17
+17,EXPIRY,fixed,6,6,"expiration date, YYMMDD",17260131,DD=00 encodes the last day of the month; YY century rule applies
+20,VARIANT,fixed,2,2,variant number (two digits),2001,fixed 2 digits; must not be merged with the following AI
+21,SERIAL,variable,,20,"serial number, up to 20 characters",21SN000123,variable length: needs FNC1 before any following AI
+30,VAR COUNT,variable,,8,"variable count (integer, up to 8 digits)",30500,"count, not a weight; no decimal point in the element string"
+37,COUNT,variable,,8,count of trade items (integer),3712,on a carton label this is vials per carton
+90,INTERNAL,variable,,30,mutually agreed field between trading partners,90LBLV03,still variable length: must be FNC1-terminated

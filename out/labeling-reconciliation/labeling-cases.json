@@ -1,0 +1,317 @@
+{
+  "record_base": {
+    "coa_lot": "L2412A",
+    "vial_lot": "L2412A",
+    "carton_lot": "L2412A",
+    "vial_mass_mg": 10.0,
+    "coa_mass_mg": 10.0,
+    "claim_kind": "peptide",
+    "content_frac": 0.85,
+    "fill_tol_frac": 0.03,
+    "declared_fill_mg": 12.13,
+    "storage_vial": "2-8 C",
+    "storage_carton": "2-8 C",
+    "storage_coa": "2-8 C",
+    "label_version": "V03",
+    "expiry_yymmdd": "260131",
+    "prod_date": "2024-01-15",
+    "shelf_life_months": 24,
+    "gtin14": "00012345600012",
+    "serial": "SN000123",
+    "pack_qty_carton": 10,
+    "pack_qty_coa": 10
+  },
+  "cases": [
+    {
+      "id": "LC-01",
+      "description": "all three documents agree; fill covers the claim at the low bound",
+      "overrides": {},
+      "expected_verdict": "consistent",
+      "expected_codes": [],
+      "computed_verdict": "consistent",
+      "computed_codes": [],
+      "peptide_span_mg": [
+        10.0012,
+        10.6198
+      ]
+    },
+    {
+      "id": "LC-02",
+      "description": "CoA lot differs from vial/carton lot",
+      "overrides": {
+        "coa_lot": "L2412B"
+      },
+      "expected_verdict": "blocked",
+      "expected_codes": [
+        "L01_LOT_MISMATCH"
+      ],
+      "computed_verdict": "blocked",
+      "computed_codes": [
+        "L01_LOT_MISMATCH"
+      ],
+      "peptide_span_mg": [
+        10.0012,
+        10.6198
+      ]
+    },
+    {
+      "id": "LC-03",
+      "description": "lot differs only by case and space",
+      "overrides": {
+        "vial_lot": " l2412a "
+      },
+      "expected_verdict": "query",
+      "expected_codes": [
+        "L02_LOT_FORMAT_ONLY"
+      ],
+      "computed_verdict": "query",
+      "computed_codes": [
+        "L02_LOT_FORMAT_ONLY"
+      ],
+      "peptide_span_mg": [
+        10.0012,
+        10.6198
+      ]
+    },
+    {
+      "id": "LC-04",
+      "description": "10.5 mg declared fill at 85 % content cannot carry a 10 mg peptide claim",
+      "overrides": {
+        "declared_fill_mg": 10.5
+      },
+      "expected_verdict": "blocked",
+      "expected_codes": [
+        "L05_PEPTIDE_SHORTFALL"
+      ],
+      "computed_verdict": "blocked",
+      "computed_codes": [
+        "L05_PEPTIDE_SHORTFALL"
+      ],
+      "peptide_span_mg": [
+        8.6572,
+        9.1928
+      ]
+    },
+    {
+      "id": "LC-05",
+      "description": "12.13 mg fill at 85 % content and 3 % tolerance clears the 10 mg claim",
+      "overrides": {
+        "declared_fill_mg": 12.13
+      },
+      "expected_verdict": "consistent",
+      "expected_codes": [],
+      "computed_verdict": "consistent",
+      "computed_codes": [],
+      "peptide_span_mg": [
+        10.0012,
+        10.6198
+      ]
+    },
+    {
+      "id": "LC-06",
+      "description": "label states 10 mg with no basis",
+      "overrides": {
+        "claim_kind": "unspecified"
+      },
+      "expected_verdict": "query",
+      "expected_codes": [
+        "L04_CLAIM_BASIS_UNSPECIFIED"
+      ],
+      "computed_verdict": "query",
+      "computed_codes": [
+        "L04_CLAIM_BASIS_UNSPECIFIED"
+      ],
+      "peptide_span_mg": [
+        10.0012,
+        10.6198
+      ]
+    },
+    {
+      "id": "LC-07",
+      "description": "label states 10 mg as-is powder at 85 % content",
+      "overrides": {
+        "claim_kind": "as-is",
+        "declared_fill_mg": 10.0
+      },
+      "expected_verdict": "query",
+      "expected_codes": [
+        "L06_BASIS_READING_GAP"
+      ],
+      "computed_verdict": "query",
+      "computed_codes": [
+        "L06_BASIS_READING_GAP"
+      ],
+      "peptide_span_mg": [
+        8.245,
+        8.755
+      ]
+    },
+    {
+      "id": "LC-08",
+      "description": "CoA storage statement contradicts label storage statement",
+      "overrides": {
+        "storage_coa": "15-25 C"
+      },
+      "expected_verdict": "blocked",
+      "expected_codes": [
+        "L07_STORAGE_MISMATCH"
+      ],
+      "computed_verdict": "blocked",
+      "computed_codes": [
+        "L07_STORAGE_MISMATCH"
+      ],
+      "peptide_span_mg": [
+        10.0012,
+        10.6198
+      ]
+    },
+    {
+      "id": "LC-09",
+      "description": "expiry encoded as 30 February",
+      "overrides": {
+        "expiry_yymmdd": "260230"
+      },
+      "expected_verdict": "blocked",
+      "expected_codes": [
+        "L09_EXPIRY_INVALID"
+      ],
+      "computed_verdict": "blocked",
+      "computed_codes": [
+        "L09_EXPIRY_INVALID"
+      ],
+      "peptide_span_mg": [
+        10.0012,
+        10.6198
+      ]
+    },
+    {
+      "id": "LC-10",
+      "description": "expiry uses the same-day convention (260115) instead of month end (260131)",
+      "overrides": {
+        "expiry_yymmdd": "260115"
+      },
+      "expected_verdict": "query",
+      "expected_codes": [
+        "L10b_EXPIRY_SAME_DAY_CONVENTION"
+      ],
+      "computed_verdict": "query",
+      "computed_codes": [
+        "L10b_EXPIRY_SAME_DAY_CONVENTION"
+      ],
+      "peptide_span_mg": [
+        10.0012,
+        10.6198
+      ]
+    },
+    {
+      "id": "LC-11",
+      "description": "expiry 260601 is past the 24-month shelf-life end 260131",
+      "overrides": {
+        "expiry_yymmdd": "260601"
+      },
+      "expected_verdict": "blocked",
+      "expected_codes": [
+        "L10_EXPIRY_BEYOND_SHELF_LIFE"
+      ],
+      "computed_verdict": "blocked",
+      "computed_codes": [
+        "L10_EXPIRY_BEYOND_SHELF_LIFE"
+      ],
+      "peptide_span_mg": [
+        10.0012,
+        10.6198
+      ]
+    },
+    {
+      "id": "LC-12",
+      "description": "GTIN check digit fails after a single digit change",
+      "overrides": {
+        "gtin14": "00012345600013"
+      },
+      "expected_verdict": "blocked",
+      "expected_codes": [
+        "L11_GTIN_CHECKSUM_INVALID"
+      ],
+      "computed_verdict": "blocked",
+      "computed_codes": [
+        "L11_GTIN_CHECKSUM_INVALID"
+      ],
+      "peptide_span_mg": [
+        10.0012,
+        10.6198
+      ]
+    },
+    {
+      "id": "LC-13",
+      "description": "label version missing from artwork record",
+      "overrides": {
+        "label_version": ""
+      },
+      "expected_verdict": "query",
+      "expected_codes": [
+        "L08_LABEL_VERSION_MISSING"
+      ],
+      "computed_verdict": "query",
+      "computed_codes": [
+        "L08_LABEL_VERSION_MISSING"
+      ],
+      "peptide_span_mg": [
+        10.0012,
+        10.6198
+      ]
+    },
+    {
+      "id": "LC-14",
+      "description": "carton says 12 vials, CoA says 10",
+      "overrides": {
+        "pack_qty_carton": 12
+      },
+      "expected_verdict": "blocked",
+      "expected_codes": [
+        "L13_PACK_QTY_MISMATCH"
+      ],
+      "computed_verdict": "blocked",
+      "computed_codes": [
+        "L13_PACK_QTY_MISMATCH"
+      ],
+      "peptide_span_mg": [
+        10.0012,
+        10.6198
+      ]
+    },
+    {
+      "id": "LC-15",
+      "description": "no unit serial on the vial label",
+      "overrides": {
+        "serial": null
+      },
+      "expected_verdict": "query",
+      "expected_codes": [
+        "L12_SERIAL_MISSING"
+      ],
+      "computed_verdict": "query",
+      "computed_codes": [
+        "L12_SERIAL_MISSING"
+      ],
+      "peptide_span_mg": [
+        10.0012,
+        10.6198
+      ]
+    },
+    {
+      "id": "LC-16",
+      "description": "storage wording differs only by dash and degree sign",
+      "overrides": {
+        "storage_coa": "2 – 8 °C"
+      },
+      "expected_verdict": "consistent",
+      "expected_codes": [],
+      "computed_verdict": "consistent",
+      "computed_codes": [],
+      "peptide_span_mg": [
+        10.0012,
+        10.6198
+      ]
+    }
+  ]
+}

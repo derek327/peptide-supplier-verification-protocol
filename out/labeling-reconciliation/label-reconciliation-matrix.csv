@@ -1,0 +1,20 @@
+check_id,check,documents_compared,rule,severity,example_mismatch,action
+L01,"lot number identical on vial, carton and CoA",vial vs carton vs CoA,normalise then exact,blocking,L2412A vs L2412B,hold batch; request CoA reissue
+L02,"lot differs only by case, spaces or separators",vial vs carton vs CoA,norm_lot() before compare,query,L-2412-A vs L2412A,record normalisation in review file
+L02b,CoA lot number absent,CoA,field present,query,blank lot field,request complete CoA
+L03,labelled mass identical on vial label and CoA,vial label vs CoA,abs diff <= 0.01 mg,blocking,10 mg vial vs 12 mg CoA,hold; mass disagreement
+L03b,vial label mass absent,vial label,field present,query,vial says 10 mg? no unit,request label proof
+L04,claim basis stated (peptide / as-is powder),vial label vs CoA assay basis,explicit field,query,10 mg with no basis,request written basis statement
+L05,lower fill bound x content >= claim,label claim vs fill spec and assay,claim / (content x (1-tol)),blocking,"10 mg claim, 10.5 mg fill, 85 % content -> 8.66 mg",shortfall; renegotiate fill spec
+L06,as-is label carries less peptide than the number suggests,label vs CoA content,claim x content,query,10 mg as-is at 85 % = 8.50 mg peptide,state both numbers
+L07,storage statement identical on all three documents,vial vs carton vs CoA,norm_storage() then compare,blocking,2-8 C vs 15-25 C,hold; storage contradiction
+L07b,storage statement present on CoA,CoA,field present,query,CoA omits storage,request complete CoA
+L08,label version present,vial label / carton artwork,field present,query,no V-number on artwork,request artwork revision record
+L09,expiry date is a real calendar date,label / CoA,YYMMDD calendar validation,blocking,260230 (30 Feb),hold; reprint label
+L09b,expiry field present,label / CoA,field present,query,no 17 field,request expiry in YYMMDD
+L10,expiry <= production + shelf life (month end),label vs CoA shelf life,"add_months(prod, months, end_of_month)",blocking,prod 2024-01-15 + 24 mo but expiry 260601,hold; arithmetic contradiction
+L10b,expiry uses same-day instead of month-end convention,label vs CoA shelf life,compare same_day vs end_of_month,query,260115 when month-end gives 260131,16 days of claim left unstated; ask convention
+L11,GTIN-14 check digit valid,2D code on label,"mod-10 weights 3,1 from the right",blocking,00012345600013,hold; reprint 2D code
+L11b,GTIN / 2D identifier present,vial or carton label,field present,query,no DataMatrix,request machine-readable identifier
+L12,serial present on unit label,vial label,AI 21 present,query,batch lot only,request unit-level serial
+L13,pack quantity identical on carton and CoA,carton vs CoA,integer equality,blocking,carton 10 vials vs CoA 12,hold; quantity disagreement
