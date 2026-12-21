@@ -3,6 +3,20 @@
   "assets": [
     {
       "kind": "zenodo",
+      "name": "W17 vial label, carton label and CoA reconciliation",
+      "record_id": "25469810",
+      "url": "https://zenodo.org/records/25469810",
+      "doi": "10.5281/zenodo.25469810",
+      "published": "2026-12-21",
+      "targets": [
+        "https://gethelixpeptide.com/quality",
+        "https://gethelixpeptide.com/news/lot-traceability-beats-anonymous-rankings"
+      ],
+      "link_verified": "2026-12-21",
+      "link_verified_how": "浏览器抽查记录页：4 条我站锚点（正文 description 2 条 + Related works 2 条 Is documented by），rel 全为 null = dofollow，全页 73 个 <a> 中 nofollow 计数 0；Publisher = Helix Peptide Research；10 个文件在档（README/6 CSV/labeling-cases.json/label_check.py）；doi.org/api/handles 与 DataCite 发布后约 1 分钟 200（DataCite related=3：2 外链 + 概念 DOI，resourceTypeGeneral=Dataset，publisher 落库）"
+    },
+    {
+      "kind": "zenodo",
       "name": "W16 freeze-drying cycle arithmetic",
       "record_id": "25174544",
       "url": "https://zenodo.org/records/25174544",
