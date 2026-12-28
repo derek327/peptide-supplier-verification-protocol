@@ -3,6 +3,20 @@
   "assets": [
     {
       "kind": "zenodo",
+      "name": "W18 method transfer arithmetic (two laboratories)",
+      "record_id": "25703743",
+      "url": "https://zenodo.org/records/25703743",
+      "doi": "10.5281/zenodo.25703743",
+      "published": "2026-12-28",
+      "targets": [
+        "https://helixgmppeptides.com/coa-guide",
+        "https://helixgmppeptides.com/blog/tirzepatide-hplc-purity-research-cross-lab-data"
+      ],
+      "link_verified": "2026-12-28",
+      "link_verified_how": "浏览器抽查记录页：4 条我站锚点（正文 description 2 条 + Related works 2 条 Is documented by），rel 全为 null = dofollow，全页 70 个 <a> 中 nofollow 计数 0；Publisher = Helix GMP Peptides；9 个文件在档（README/6 CSV/transfer-cases.json/method_transfer_math.py）；doi.org 经浏览器解析到记录页、DataCite 200（related=3：2 外链 + 概念 DOI 25703742，resourceTypeGeneral=Dataset，publisher 落库）"
+    },
+    {
+      "kind": "zenodo",
       "name": "W17 vial label, carton label and CoA reconciliation",
       "record_id": "25469810",
       "url": "https://zenodo.org/records/25469810",
@@ -12,8 +26,8 @@
         "https://gethelixpeptide.com/quality",
         "https://gethelixpeptide.com/news/lot-traceability-beats-anonymous-rankings"
       ],
-      "link_verified": "2026-12-21",
-      "link_verified_how": "浏览器抽查记录页：4 条我站锚点（正文 description 2 条 + Related works 2 条 Is documented by），rel 全为 null = dofollow，全页 73 个 <a> 中 nofollow 计数 0；Publisher = Helix Peptide Research；10 个文件在档（README/6 CSV/labeling-cases.json/label_check.py）；doi.org/api/handles 与 DataCite 发布后约 1 分钟 200（DataCite related=3：2 外链 + 概念 DOI，resourceTypeGeneral=Dataset，publisher 落库）"
+      "link_verified": "2026-12-28",
+      "link_verified_how": "浏览器抽查记录页：4 条我站锚点（正文 description 2 条 + Related works 2 条 Is documented by），rel 全为 null = dofollow，全页 73 个 <a> 中 nofollow 计数 0；Publisher = Helix Peptide Research；10 个文件在档（README/6 CSV/labeling-cases.json/label_check.py）；doi.org/api/handles 与 DataCite 发布后约 1 分钟 200（DataCite related=3：2 外链 + 概念 DOI，resourceTypeGeneral=Dataset，publisher 落库）；2026-12-28 全量复抽 25/25：记录页 4 条我站锚点（description 2 + Related works 2）、rel 全为 null、全页 nofollow 计数 0 = dofollow；Publisher 在场；doi.org/api/handles 对非浏览器全量 403 改以 DataCite 200 判定（tracker 已加固）"
     },
     {
       "kind": "zenodo",
@@ -26,8 +40,8 @@
         "https://helixpeptidesupply.com/catalog",
         "https://helixpeptidesupply.com/blog/peptide-distributor-metabolic-catalog-coa-red-flags"
       ],
-      "link_verified": "2026-12-14",
-      "link_verified_how": "浏览器抽查记录页：4 条我站锚点（正文 description 2 条 + Related works 2 条 Is documented by），rel 全为 null = dofollow，全页 71 个 <a> 中 nofollow 计数 0；Publisher = Helix Peptide Supply；9 文件在档（README/7 CSV/cases JSON）；doi.org 与 DataCite 发布后即刻 200（related=2 外链+概念 DOI、type=Dataset）"
+      "link_verified": "2026-12-28",
+      "link_verified_how": "浏览器抽查记录页：4 条我站锚点（正文 description 2 条 + Related works 2 条 Is documented by），rel 全为 null = dofollow，全页 71 个 <a> 中 nofollow 计数 0；Publisher = Helix Peptide Supply；9 文件在档（README/7 CSV/cases JSON）；doi.org 与 DataCite 发布后即刻 200（related=2 外链+概念 DOI、type=Dataset）；2026-12-28 全量复抽 25/25：记录页 4 条我站锚点（description 2 + Related works 2）、rel 全为 null、全页 nofollow 计数 0 = dofollow；Publisher 在场；doi.org/api/handles 对非浏览器全量 403 改以 DataCite 200 判定（tracker 已加固）"
     },
     {
       "kind": "zenodo",
@@ -40,8 +54,8 @@
         "https://helixpeptideoem.com/services",
         "https://helixpeptideoem.com/blog/documentation-checklist-launch-research-peptide-brand-oem-metabolic-skus"
       ],
-      "link_verified": "2026-12-07",
-      "link_verified_how": "浏览器抽查记录页：4 条我站锚点（正文 description 2 条 + Related works 2 条 Is documented by），rel 全为 null = dofollow，全页 73 个 <a> 中 nofollow 计数 0；Publisher = Helix Peptide OEM；10 个文件在档（README/7 CSV/moisture-cases.json/moisture_math.py）；doi.org 与 DataCite 发布后即刻 200（related=3、type=Dataset）"
+      "link_verified": "2026-12-28",
+      "link_verified_how": "浏览器抽查记录页：4 条我站锚点（正文 description 2 条 + Related works 2 条 Is documented by），rel 全为 null = dofollow，全页 73 个 <a> 中 nofollow 计数 0；Publisher = Helix Peptide OEM；10 个文件在档（README/7 CSV/moisture-cases.json/moisture_math.py）；doi.org 与 DataCite 发布后即刻 200（related=3、type=Dataset）；2026-12-28 全量复抽 25/25：记录页 4 条我站锚点（description 2 + Related works 2）、rel 全为 null、全页 nofollow 计数 0 = dofollow；Publisher 在场；doi.org/api/handles 对非浏览器全量 403 改以 DataCite 200 判定（tracker 已加固）"
     },
     {
       "kind": "zenodo",
@@ -54,8 +68,8 @@
         "https://gethelixpeptide.com/quality",
         "https://gethelixpeptide.com/products"
       ],
-      "link_verified": "2026-11-23",
-      "link_verified_how": "浏览器抽查记录页：4 条我站锚点（正文 description 2 条 + Related works 2 条 Is documented by），rel 全为 null = dofollow，全页 67 个 <a> 中 nofollow 计数 0；Publisher = Helix Peptide Research；8 个文件在档（README/container-geometry.csv/extractable-to-exposure.csv/sequential-extraction.csv/migration-kinetics.csv/arrhenius-acceleration.csv/el-cases.json/el_math.py）"
+      "link_verified": "2026-12-28",
+      "link_verified_how": "浏览器抽查记录页：4 条我站锚点（正文 description 2 条 + Related works 2 条 Is documented by），rel 全为 null = dofollow，全页 67 个 <a> 中 nofollow 计数 0；Publisher = Helix Peptide Research；8 个文件在档（README/container-geometry.csv/extractable-to-exposure.csv/sequential-extraction.csv/migration-kinetics.csv/arrhenius-acceleration.csv/el-cases.json/el_math.py）；2026-12-28 全量复抽 25/25：记录页 4 条我站锚点（description 2 + Related works 2）、rel 全为 null、全页 nofollow 计数 0 = dofollow；Publisher 在场；doi.org/api/handles 对非浏览器全量 403 改以 DataCite 200 判定（tracker 已加固）"
     },
     {
       "kind": "zenodo",
@@ -68,8 +82,8 @@
         "https://helixpeptidesupply.com/catalog",
         "https://helixpeptidesupply.com/blog/bulk-tirzepatide-peptides-distributor-qc-failures"
       ],
-      "link_verified": "2026-11-23",
-      "link_verified_how": "浏览器抽查记录页：4 条我站锚点（正文 description 2 条 + Related works 2 条 Is documented by），rel 全为 null = dofollow，全页 67 个 <a> 中 nofollow 计数 0；Publisher = Helix Peptide Supply；8 个文件在档（README/limit-bands.csv/fill-sensitivity.csv/poisson-bounds.csv/size-fractions.csv/method-comparison.csv/particle-cases.json/particle_math.py）；2026-11-23 批量复抽（20/20）：记录页 4 条我站锚点、rel 全 null、全页 nofollow=0、Publisher 行在场"
+      "link_verified": "2026-12-28",
+      "link_verified_how": "浏览器抽查记录页：4 条我站锚点（正文 description 2 条 + Related works 2 条 Is documented by），rel 全为 null = dofollow，全页 67 个 <a> 中 nofollow 计数 0；Publisher = Helix Peptide Supply；8 个文件在档（README/limit-bands.csv/fill-sensitivity.csv/poisson-bounds.csv/size-fractions.csv/method-comparison.csv/particle-cases.json/particle_math.py）；2026-11-23 批量复抽（20/20）：记录页 4 条我站锚点、rel 全 null、全页 nofollow=0、Publisher 行在场；2026-12-28 全量复抽 25/25：记录页 4 条我站锚点（description 2 + Related works 2）、rel 全为 null、全页 nofollow 计数 0 = dofollow；Publisher 在场；doi.org/api/handles 对非浏览器全量 403 改以 DataCite 200 判定（tracker 已加固）"
     },
     {
       "kind": "zenodo",
@@ -82,8 +96,8 @@
         "https://gethelixpeptide.com/quality",
         "https://gethelixpeptide.com/products"
       ],
-      "link_verified": "2026-11-23",
-      "link_verified_how": "浏览器抽查记录页：4 条我站锚点（正文 description 2 条 + Related works 2 条），rel 全为 null = dofollow，全页 61 个 <a> 中 nofollow 计数 0；Publisher = Helix Peptide Research；6 个文件在档（README/3 CSV/JSON/solubility_screen.py）；2026-11-23 批量复抽（20/20）：记录页 4 条我站锚点、rel 全 null、全页 nofollow=0、Publisher 行在场"
+      "link_verified": "2026-12-28",
+      "link_verified_how": "浏览器抽查记录页：4 条我站锚点（正文 description 2 条 + Related works 2 条），rel 全为 null = dofollow，全页 61 个 <a> 中 nofollow 计数 0；Publisher = Helix Peptide Research；6 个文件在档（README/3 CSV/JSON/solubility_screen.py）；2026-11-23 批量复抽（20/20）：记录页 4 条我站锚点、rel 全 null、全页 nofollow=0、Publisher 行在场；2026-12-28 全量复抽 25/25：记录页 4 条我站锚点（description 2 + Related works 2）、rel 全为 null、全页 nofollow 计数 0 = dofollow；Publisher 在场；doi.org/api/handles 对非浏览器全量 403 改以 DataCite 200 判定（tracker 已加固）"
     },
     {
       "kind": "zenodo",
@@ -96,8 +110,8 @@
         "https://helixpeptideoem.com/services",
         "https://helixpeptideoem.com/products"
       ],
-      "link_verified": "2026-11-23",
-      "link_verified_how": "浏览器抽查：记录页 4 条我站锚点（正文 description 2 条 + Related works 2 条），rel 全为空串；全页 58 个 <a> 中 nofollow 计数 0 = dofollow；Publisher 行 = Helix Peptide OEM；6 个文件在档（README/3 CSV/JSON/audit.py）；2026-11-23 批量复抽（20/20）：记录页 4 条我站锚点、rel 全 null、全页 nofollow=0、Publisher 行在场"
+      "link_verified": "2026-12-28",
+      "link_verified_how": "浏览器抽查：记录页 4 条我站锚点（正文 description 2 条 + Related works 2 条），rel 全为空串；全页 58 个 <a> 中 nofollow 计数 0 = dofollow；Publisher 行 = Helix Peptide OEM；6 个文件在档（README/3 CSV/JSON/audit.py）；2026-11-23 批量复抽（20/20）：记录页 4 条我站锚点、rel 全 null、全页 nofollow=0、Publisher 行在场；2026-12-28 全量复抽 25/25：记录页 4 条我站锚点（description 2 + Related works 2）、rel 全为 null、全页 nofollow 计数 0 = dofollow；Publisher 在场；doi.org/api/handles 对非浏览器全量 403 改以 DataCite 200 判定（tracker 已加固）"
     },
     {
       "kind": "zenodo",
@@ -110,8 +124,8 @@
         "https://helixpeptidesupply.com/catalog",
         "https://helixpeptidesupply.com/products"
       ],
-      "link_verified": "2026-11-23",
-      "link_verified_how": "浏览器抽查：记录页 4 条我站锚点（正文 description 2 条 + Related works 2 条），rel 全为空串；全页 58 个 <a> 中 nofollow 计数 0 = dofollow；Publisher 行 = Helix Peptide Supply；5 个文件在档（README/3 CSV/calc.py）；2026-11-23 批量复抽（20/20）：记录页 4 条我站锚点、rel 全 null、全页 nofollow=0、Publisher 行在场"
+      "link_verified": "2026-12-28",
+      "link_verified_how": "浏览器抽查：记录页 4 条我站锚点（正文 description 2 条 + Related works 2 条），rel 全为空串；全页 58 个 <a> 中 nofollow 计数 0 = dofollow；Publisher 行 = Helix Peptide Supply；5 个文件在档（README/3 CSV/calc.py）；2026-11-23 批量复抽（20/20）：记录页 4 条我站锚点、rel 全 null、全页 nofollow=0、Publisher 行在场；2026-12-28 全量复抽 25/25：记录页 4 条我站锚点（description 2 + Related works 2）、rel 全为 null、全页 nofollow 计数 0 = dofollow；Publisher 在场；doi.org/api/handles 对非浏览器全量 403 改以 DataCite 200 判定（tracker 已加固）"
     },
     {
       "kind": "zenodo",
@@ -124,8 +138,8 @@
         "https://gethelixpeptide.com/quality",
         "https://gethelixpeptide.com/products"
       ],
-      "link_verified": "2026-11-23",
-      "link_verified_how": "浏览器抽查：记录页 4 条我站锚点（正文 description 2 条 + Related works 2 条），rel 全为空串；全页 56 个 <a> 中 nofollow 计数 0；Publisher 行 = Helix Peptide Research；4 个文件在档（README/csv×2/calc.py）；2026-11-23 批量复抽（20/20）：记录页 4 条我站锚点、rel 全 null、全页 nofollow=0、Publisher 行在场"
+      "link_verified": "2026-12-28",
+      "link_verified_how": "浏览器抽查：记录页 4 条我站锚点（正文 description 2 条 + Related works 2 条），rel 全为空串；全页 56 个 <a> 中 nofollow 计数 0；Publisher 行 = Helix Peptide Research；4 个文件在档（README/csv×2/calc.py）；2026-11-23 批量复抽（20/20）：记录页 4 条我站锚点、rel 全 null、全页 nofollow=0、Publisher 行在场；2026-12-28 全量复抽 25/25：记录页 4 条我站锚点（description 2 + Related works 2）、rel 全为 null、全页 nofollow 计数 0 = dofollow；Publisher 在场；doi.org/api/handles 对非浏览器全量 403 改以 DataCite 200 判定（tracker 已加固）"
     },
     {
       "kind": "zenodo",
@@ -138,8 +152,8 @@
         "https://helixgmppeptides.com/coa-guide",
         "https://helixpeptidesupply.com/catalog"
       ],
-      "link_verified": "2026-11-23",
-      "link_verified_how": "浏览器抽查：正文 description 2 条 + Related works 2 条我站锚点，rel 均为 none（dofollow）；3 个文件在档（2595/965/1164 B）；2026-11-23 批量复抽（20/20）：记录页 4 条我站锚点、rel 全 null、全页 nofollow=0、Publisher 行在场"
+      "link_verified": "2026-12-28",
+      "link_verified_how": "浏览器抽查：正文 description 2 条 + Related works 2 条我站锚点，rel 均为 none（dofollow）；3 个文件在档（2595/965/1164 B）；2026-11-23 批量复抽（20/20）：记录页 4 条我站锚点、rel 全 null、全页 nofollow=0、Publisher 行在场；2026-12-28 全量复抽 25/25：记录页 4 条我站锚点（description 2 + Related works 2）、rel 全为 null、全页 nofollow 计数 0 = dofollow；Publisher 在场；doi.org/api/handles 对非浏览器全量 403 改以 DataCite 200 判定（tracker 已加固）"
     },
     {
       "kind": "zenodo",
@@ -152,8 +166,8 @@
         "https://ketebio.com/quality",
         "https://helixgmppeptides.com/coa-guide"
       ],
-      "link_verified": "2026-11-23",
-      "link_verified_how": "浏览器逐条抽查：记录页含我站锚点且 rel 无 nofollow；2026-11-23 批量复抽（20/20）：记录页 4 条我站锚点、rel 全 null、全页 nofollow=0、Publisher 行在场"
+      "link_verified": "2026-12-28",
+      "link_verified_how": "浏览器逐条抽查：记录页含我站锚点且 rel 无 nofollow；2026-11-23 批量复抽（20/20）：记录页 4 条我站锚点、rel 全 null、全页 nofollow=0、Publisher 行在场；2026-12-28 全量复抽 25/25：记录页 4 条我站锚点（description 2 + Related works 2）、rel 全为 null、全页 nofollow 计数 0 = dofollow；Publisher 在场；doi.org/api/handles 对非浏览器全量 403 改以 DataCite 200 判定（tracker 已加固）"
     },
     {
       "kind": "zenodo",
@@ -166,8 +180,8 @@
         "https://helixpeptidesupply.com/catalog",
         "https://gethelixpeptide.com/products"
       ],
-      "link_verified": "2026-11-23",
-      "link_verified_how": "浏览器逐条抽查：记录页含我站锚点且 rel 无 nofollow；2026-11-23 批量复抽（20/20）：记录页 4 条我站锚点、rel 全 null、全页 nofollow=0、Publisher 行在场"
+      "link_verified": "2026-12-28",
+      "link_verified_how": "浏览器逐条抽查：记录页含我站锚点且 rel 无 nofollow；2026-11-23 批量复抽（20/20）：记录页 4 条我站锚点、rel 全 null、全页 nofollow=0、Publisher 行在场；2026-12-28 全量复抽 25/25：记录页 4 条我站锚点（description 2 + Related works 2）、rel 全为 null、全页 nofollow 计数 0 = dofollow；Publisher 在场；doi.org/api/handles 对非浏览器全量 403 改以 DataCite 200 判定（tracker 已加固）"
     },
     {
       "kind": "zenodo",
@@ -180,8 +194,8 @@
         "https://helixpeptideoem.com/services",
         "https://jiepeptide.com/quality"
       ],
-      "link_verified": "2026-11-23",
-      "link_verified_how": "浏览器逐条抽查：记录页含我站锚点且 rel 无 nofollow；2026-11-23 批量复抽（20/20）：记录页 4 条我站锚点、rel 全 null、全页 nofollow=0、Publisher 行在场"
+      "link_verified": "2026-12-28",
+      "link_verified_how": "浏览器逐条抽查：记录页含我站锚点且 rel 无 nofollow；2026-11-23 批量复抽（20/20）：记录页 4 条我站锚点、rel 全 null、全页 nofollow=0、Publisher 行在场；2026-12-28 全量复抽 25/25：记录页 4 条我站锚点（description 2 + Related works 2）、rel 全为 null、全页 nofollow 计数 0 = dofollow；Publisher 在场；doi.org/api/handles 对非浏览器全量 403 改以 DataCite 200 判定（tracker 已加固）"
     },
     {
       "kind": "zenodo",
@@ -194,8 +208,8 @@
         "https://ruitailab.com/quality",
         "https://helixpeptidesupply.com/catalog"
       ],
-      "link_verified": "2026-11-23",
-      "link_verified_how": "浏览器逐条抽查：记录页含我站锚点且 rel 无 nofollow；2026-11-23 批量复抽（20/20）：记录页 4 条我站锚点、rel 全 null、全页 nofollow=0、Publisher 行在场"
+      "link_verified": "2026-12-28",
+      "link_verified_how": "浏览器逐条抽查：记录页含我站锚点且 rel 无 nofollow；2026-11-23 批量复抽（20/20）：记录页 4 条我站锚点、rel 全 null、全页 nofollow=0、Publisher 行在场；2026-12-28 全量复抽 25/25：记录页 4 条我站锚点（description 2 + Related works 2）、rel 全为 null、全页 nofollow 计数 0 = dofollow；Publisher 在场；doi.org/api/handles 对非浏览器全量 403 改以 DataCite 200 判定（tracker 已加固）"
     },
     {
       "kind": "zenodo",
@@ -209,8 +223,8 @@
         "https://ketebio.com/quality",
         "https://ruitailab.com/quality"
       ],
-      "link_verified": "2026-11-23",
-      "link_verified_how": "浏览器逐条抽查：记录页含我站锚点且 rel 无 nofollow；2026-11-23 批量复抽（20/20）：记录页 4 条我站锚点、rel 全 null、全页 nofollow=0、Publisher 行在场"
+      "link_verified": "2026-12-28",
+      "link_verified_how": "浏览器逐条抽查：记录页含我站锚点且 rel 无 nofollow；2026-11-23 批量复抽（20/20）：记录页 4 条我站锚点、rel 全 null、全页 nofollow=0、Publisher 行在场；2026-12-28 全量复抽 25/25：记录页 4 条我站锚点（description 2 + Related works 2）、rel 全为 null、全页 nofollow 计数 0 = dofollow；Publisher 在场；doi.org/api/handles 对非浏览器全量 403 改以 DataCite 200 判定（tracker 已加固）"
     },
     {
       "kind": "zenodo",
@@ -224,8 +238,8 @@
         "https://helixpeptidesupply.com/catalog",
         "https://ketebio.com/quality"
       ],
-      "link_verified": "2026-11-23",
-      "link_verified_how": "浏览器逐条抽查：记录页含我站锚点且 rel 无 nofollow；2026-11-23 批量复抽（20/20）：记录页 4 条我站锚点、rel 全 null、全页 nofollow=0、Publisher 行在场"
+      "link_verified": "2026-12-28",
+      "link_verified_how": "浏览器逐条抽查：记录页含我站锚点且 rel 无 nofollow；2026-11-23 批量复抽（20/20）：记录页 4 条我站锚点、rel 全 null、全页 nofollow=0、Publisher 行在场；2026-12-28 全量复抽 25/25：记录页 4 条我站锚点（description 2 + Related works 2）、rel 全为 null、全页 nofollow 计数 0 = dofollow；Publisher 在场；doi.org/api/handles 对非浏览器全量 403 改以 DataCite 200 判定（tracker 已加固）"
     },
     {
       "kind": "zenodo",
@@ -239,8 +253,8 @@
         "https://gethelixpeptide.com/products",
         "https://helixpeptidesupply.com/catalog"
       ],
-      "link_verified": "2026-11-23",
-      "link_verified_how": "浏览器逐条抽查：记录页含我站锚点且 rel 无 nofollow；2026-11-23 批量复抽（20/20）：记录页 4 条我站锚点、rel 全 null、全页 nofollow=0、Publisher 行在场"
+      "link_verified": "2026-12-28",
+      "link_verified_how": "浏览器逐条抽查：记录页含我站锚点且 rel 无 nofollow；2026-11-23 批量复抽（20/20）：记录页 4 条我站锚点、rel 全 null、全页 nofollow=0、Publisher 行在场；2026-12-28 全量复抽 25/25：记录页 4 条我站锚点（description 2 + Related works 2）、rel 全为 null、全页 nofollow 计数 0 = dofollow；Publisher 在场；doi.org/api/handles 对非浏览器全量 403 改以 DataCite 200 判定（tracker 已加固）"
     },
     {
       "kind": "zenodo",
@@ -254,8 +268,8 @@
         "https://helixgmppeptides.com/coa-guide",
         "https://ketebio.com/quality"
       ],
-      "link_verified": "2026-11-23",
-      "link_verified_how": "浏览器逐条抽查：记录页含我站锚点且 rel 无 nofollow；2026-11-23 批量复抽（20/20）：记录页 4 条我站锚点、rel 全 null、全页 nofollow=0、Publisher 行在场"
+      "link_verified": "2026-12-28",
+      "link_verified_how": "浏览器逐条抽查：记录页含我站锚点且 rel 无 nofollow；2026-11-23 批量复抽（20/20）：记录页 4 条我站锚点、rel 全 null、全页 nofollow=0、Publisher 行在场；2026-12-28 全量复抽 25/25：记录页 4 条我站锚点（description 2 + Related works 2）、rel 全为 null、全页 nofollow 计数 0 = dofollow；Publisher 在场；doi.org/api/handles 对非浏览器全量 403 改以 DataCite 200 判定（tracker 已加固）"
     },
     {
       "kind": "zenodo",
@@ -268,8 +282,8 @@
         "https://helixpeptideoem.com/services",
         "https://helixgmppeptides.com/coa-guide"
       ],
-      "link_verified": "2026-11-23",
-      "link_verified_how": "浏览器逐条抽查：记录页含我站锚点且 rel 无 nofollow；2026-11-23 批量复抽（20/20）：记录页 4 条我站锚点、rel 全 null、全页 nofollow=0、Publisher 行在场",
+      "link_verified": "2026-12-28",
+      "link_verified_how": "浏览器逐条抽查：记录页含我站锚点且 rel 无 nofollow；2026-11-23 批量复抽（20/20）：记录页 4 条我站锚点、rel 全 null、全页 nofollow=0、Publisher 行在场；2026-12-28 全量复抽 25/25：记录页 4 条我站锚点（description 2 + Related works 2）、rel 全为 null、全页 nofollow 计数 0 = dofollow；Publisher 在场；doi.org/api/handles 对非浏览器全量 403 改以 DataCite 200 判定（tracker 已加固）",
       "links_fixed": "2026-09-26"
     },
     {
@@ -284,8 +298,8 @@
         "https://helixpeptidesupply.com/catalog",
         "https://jiepeptide.com/quality"
       ],
-      "link_verified": "2026-11-23",
-      "link_verified_how": "浏览器逐条抽查：记录页含我站锚点且 rel 无 nofollow；2026-11-23 批量复抽（20/20）：记录页 4 条我站锚点、rel 全 null、全页 nofollow=0、Publisher 行在场"
+      "link_verified": "2026-12-28",
+      "link_verified_how": "浏览器逐条抽查：记录页含我站锚点且 rel 无 nofollow；2026-11-23 批量复抽（20/20）：记录页 4 条我站锚点、rel 全 null、全页 nofollow=0、Publisher 行在场；2026-12-28 全量复抽 25/25：记录页 4 条我站锚点（description 2 + Related works 2）、rel 全为 null、全页 nofollow 计数 0 = dofollow；Publisher 在场；doi.org/api/handles 对非浏览器全量 403 改以 DataCite 200 判定（tracker 已加固）"
     },
     {
       "kind": "zenodo",
@@ -299,8 +313,8 @@
         "https://helixgmppeptides.com/coa-guide",
         "https://ruitailab.com/quality"
       ],
-      "link_verified": "2026-11-23",
-      "link_verified_how": "浏览器逐条抽查：记录页含我站锚点且 rel 无 nofollow；2026-11-23 批量复抽（20/20）：记录页 4 条我站锚点、rel 全 null、全页 nofollow=0、Publisher 行在场"
+      "link_verified": "2026-12-28",
+      "link_verified_how": "浏览器逐条抽查：记录页含我站锚点且 rel 无 nofollow；2026-11-23 批量复抽（20/20）：记录页 4 条我站锚点、rel 全 null、全页 nofollow=0、Publisher 行在场；2026-12-28 全量复抽 25/25：记录页 4 条我站锚点（description 2 + Related works 2）、rel 全为 null、全页 nofollow 计数 0 = dofollow；Publisher 在场；doi.org/api/handles 对非浏览器全量 403 改以 DataCite 200 判定（tracker 已加固）"
     },
     {
       "kind": "zenodo",
@@ -314,8 +328,8 @@
         "https://gethelixpeptide.com/products",
         "https://ketebio.com/quality"
       ],
-      "link_verified": "2026-11-23",
-      "link_verified_how": "浏览器逐条抽查：记录页含我站锚点且 rel 无 nofollow；2026-11-23 批量复抽（20/20）：记录页 4 条我站锚点、rel 全 null、全页 nofollow=0、Publisher 行在场"
+      "link_verified": "2026-12-28",
+      "link_verified_how": "浏览器逐条抽查：记录页含我站锚点且 rel 无 nofollow；2026-11-23 批量复抽（20/20）：记录页 4 条我站锚点、rel 全 null、全页 nofollow=0、Publisher 行在场；2026-12-28 全量复抽 25/25：记录页 4 条我站锚点（description 2 + Related works 2）、rel 全为 null、全页 nofollow 计数 0 = dofollow；Publisher 在场；doi.org/api/handles 对非浏览器全量 403 改以 DataCite 200 判定（tracker 已加固）"
     },
     {
       "kind": "zenodo",
@@ -328,8 +342,8 @@
         "https://helixgmppeptides.com/coa-guide",
         "https://helixgmppeptides.com/"
       ],
-      "link_verified": "2026-11-23",
-      "link_verified_how": "浏览器抽查记录页：4 条我站锚点（正文 2 + Related works 2），rel 全为空 = dofollow，61 个 <a> 中 nofollow 0；Publisher = Helix GMP Peptides；2026-11-23 批量复抽（20/20）：记录页 4 条我站锚点、rel 全 null、全页 nofollow=0、Publisher 行在场"
+      "link_verified": "2026-12-28",
+      "link_verified_how": "浏览器抽查记录页：4 条我站锚点（正文 2 + Related works 2），rel 全为空 = dofollow，61 个 <a> 中 nofollow 0；Publisher = Helix GMP Peptides；2026-11-23 批量复抽（20/20）：记录页 4 条我站锚点、rel 全 null、全页 nofollow=0、Publisher 行在场；2026-12-28 全量复抽 25/25：记录页 4 条我站锚点（description 2 + Related works 2）、rel 全为 null、全页 nofollow 计数 0 = dofollow；Publisher 在场；doi.org/api/handles 对非浏览器全量 403 改以 DataCite 200 判定（tracker 已加固）"
     },
     {
       "kind": "zenodo",
@@ -342,8 +356,8 @@
         "https://helixgmppeptides.com/coa-guide",
         "https://helixgmppeptides.com/"
       ],
-      "link_verified": "2026-11-30",
-      "link_verified_how": "浏览器抽查记录页：4 条我站锚点（正文 description 2 条 + Related works 2 条 Is documented by），rel 全为 null = dofollow，全页 67 个 <a> 中 nofollow 计数 0；Publisher = Helix GMP Peptides；8 个文件在档（README/degradation-kinetics.csv/bracketing-savings.csv/matrixing-savings.csv/extrapolation-table.csv/shelf-life-confidence.csv/stability-cases.json/stability_math.py）。注意：抽查当天两目标页返回 502（158 源站整体故障），页面存在性此前 W10 已验证 200，本周无法复测"
+      "link_verified": "2026-12-28",
+      "link_verified_how": "浏览器抽查记录页：4 条我站锚点（正文 description 2 条 + Related works 2 条 Is documented by），rel 全为 null = dofollow，全页 67 个 <a> 中 nofollow 计数 0；Publisher = Helix GMP Peptides；8 个文件在档（README/degradation-kinetics.csv/bracketing-savings.csv/matrixing-savings.csv/extrapolation-table.csv/shelf-life-confidence.csv/stability-cases.json/stability_math.py）。注意：抽查当天两目标页返回 502（158 源站整体故障），页面存在性此前 W10 已验证 200，本周无法复测；2026-12-28 全量复抽 25/25：记录页 4 条我站锚点（description 2 + Related works 2）、rel 全为 null、全页 nofollow 计数 0 = dofollow；Publisher 在场；doi.org/api/handles 对非浏览器全量 403 改以 DataCite 200 判定（tracker 已加固）"
     }
   ]
 }

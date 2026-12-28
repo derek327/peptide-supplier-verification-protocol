@@ -49,6 +49,24 @@ def check_doi(asset):
     if not doi:
         return False, "台账缺 doi 字段"
     status, body = get(f"https://doi.org/api/handles/{doi}")
+    st2, body2 = get(f"https://api.datacite.org/dois/{doi}")
+    related = None
+    dc_url = None
+    if st2 == 200:
+        try:
+            attrs = json.loads(body2).get("data", {}).get("attributes", {})
+            related = len(attrs.get("relatedIdentifiers") or [])
+            dc_url = attrs.get("url")
+        except Exception:
+            related = None
+    if status in (403, 429):
+        # 2026-12-28 起 doi.org/api/handles 对非浏览器客户端全量返 403（Cloudflare 挑战），
+        # 与 DOI 是否撤回无关 → 改以 DataCite 登记状态判定，并把双方码写进 detail
+        if st2 == 200:
+            return True, (f"DOI 正常（doi.org API {status} 反爬，以 DataCite 200 判定）→ "
+                          f"{dc_url or '(未返回 URL)'}" + (f" / DataCite related={related}"
+                                                          if related is not None else ""))
+        return False, f"DOI 两侧都失败：doi.org API {status}、DataCite HTTP {st2}"
     if status != 200:
         age = _published_age(asset)
         if age is not None and age <= GRACE_DAYS:
@@ -61,14 +79,6 @@ def check_doi(asset):
                        if v.get("type") == "URL"), None) or "(未返回 URL)"
     except Exception:
         target = "(解析响应异常)"
-    st2, body2 = get(f"https://api.datacite.org/dois/{doi}")
-    related = None
-    if st2 == 200:
-        try:
-            related = len(json.loads(body2).get("data", {}).get("attributes", {})
-                          .get("relatedIdentifiers") or [])
-        except Exception:
-            related = None
     detail = f"DOI 正常 → {target}"
     if related is not None:
         detail += f" / DataCite related={related}"
