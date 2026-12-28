@@ -853,6 +853,85 @@ RECORDS = {
         "version": "1.0",
         "dir": "labeling-reconciliation",
     },
+    "method-transfer": {
+        "title": (
+            "Method Transfer Arithmetic for Research Peptide Analytical Procedures: Pooled SD, "
+            "F Ratio, Confidence and Prediction Intervals, Equivalence Limits, Sample Size and "
+            "Variance Components"
+        ),
+        "description": (
+            "<p>A deterministic reference set for reading a laboratory-to-laboratory method "
+            "transfer report on a research peptide analytical procedure. Nine files: a pooled "
+            "SD and F ratio grid (three laboratory SD pairs at n = 6 each); a two-laboratory "
+            "mean comparison table with standard error, t, df, p, 95&nbsp;% confidence interval "
+            "and equivalence verdict at declared limits of 0.5 and 1.0 percentage points; an "
+            "equivalence sample-size table over delta/sigma 0.5&ndash;4.0 at 80, 90 and 95&nbsp;% "
+            "power; a variance-components grid splitting repeatability s_r, between-laboratory "
+            "s_L and reproducibility s_R with the percentage of variance attributable to the "
+            "laboratory; a confidence-versus-prediction interval table for n = 3&ndash;20; a "
+            "power-versus-n table; fourteen fixed transfer review cases with computed verdicts; "
+            "a self-testing calculator; and a README.</p>"
+            "<p>The arithmetic is closed form. Two laboratories reporting 99.12&nbsp;% (s 0.42) "
+            "and 98.74&nbsp;% (s 0.61) with six replicates each pool to s<sub>p</sub> = "
+            "0.5237 with df 10; the variance ratio is 2.1094 against a critical F(0.95; 5, 5) "
+            "of 5.0503. The difference of 0.38 points has a standard error of 0.3024, t = "
+            "1.2568, p = 0.2374 and a 95&nbsp;% confidence interval of (&minus;0.2937, "
+            "+1.0537) &mdash; a true one-point difference fits the data. The same interval "
+            "passes a declared limit of 1.2 points and fails at 1.0, and at n = 6 the interval "
+            "half-width of 0.6737 means no limit below 0.674 can be shown whatever the data "
+            "are (n = 10 brings the zero-difference floor to 0.4920). Sample size per group "
+            "is 12.37&nbsp;&times;&nbsp;(sigma/delta)<sup>2</sup> at 80&nbsp;% power: 13 per "
+            "group for sigma 0.5 and delta 0.5, 4 for delta 1.0. With s_r 0.45 and s_L 0.30 the "
+            "reproducibility SD is 0.5408, 30.77&nbsp;% of the variance is the laboratory, and "
+            "the limits are r = 1.26 and R = 1.514; at s_L 0.60 the laboratory share is "
+            "64&nbsp;% and R = 2.100. A single future check result is bounded by a prediction "
+            "interval 2.65 times wider than the interval on the mean at n = 6 (97.65&ndash;"
+            "100.59 around 99.12 for s 0.53), rising to 4.58 times at n = 20.</p>"
+            "<p>Invariants checked before release: the t and F quantiles match published "
+            "anchors (t(0.975, 10) = 2.2281, F(0.95; 5, 5) = 5.0503, F(0.95; 10, 10) = 2.9782); "
+            "the pooled SD reproduces the worked comparison with p = 0.2374 and CI "
+            "(&minus;0.2937, 1.0537); the equivalence verdict flips only when the declared "
+            "limit exceeds the larger absolute bound; the sample-size anchor is 3.09 per group "
+            "at sigma 0.5, delta 1.0, 80&nbsp;% power; s_R and the laboratory variance share "
+            "reproduce 0.5408 and 30.77&nbsp;%; the prediction-to-confidence ratio rises from "
+            "2.6458 at n = 6 to 4.5826 at n = 20; power at a true difference of 1.0 rises from "
+            "0.8074 at n = 4 to 0.9992 at n = 13; and all fourteen case verdicts match their "
+            "declared expectations (15 self-test checks).</p>"
+            "<p>Stated limits: the two laboratory results are illustrative numbers, not "
+            "measurements of any material or any named laboratory; t and F quantiles assume "
+            "normal distributions and independent replicates; the sample-size formula is the "
+            "normal approximation; and nothing here is a handling instruction, a storage "
+            "instruction, a dose or a statement about any biological effect.</p>"
+            "<p>Certificate of analysis structure and the documentation a receiving laboratory "
+            "returns: <a href=\"https://helixgmppeptides.com/coa-guide\">"
+            "helixgmppeptides.com/coa-guide</a>. Reading two laboratories' purity numbers on one "
+            "lot side by side: <a href=\"https://helixgmppeptides.com/blog/"
+            "tirzepatide-hplc-purity-research-cross-lab-data\">"
+            "helixgmppeptides.com/blog/tirzepatide-hplc-purity-research-cross-lab-data</a>.</p>"
+        ),
+        "creator": "Helix GMP Peptides",
+        "affiliation": "Helix GMP Peptides (research peptide documentation)",
+        "keywords": [
+            "method transfer", "analytical procedure transfer", "pooled standard deviation",
+            "F ratio", "equivalence limit", "confidence interval", "prediction interval",
+            "sample size", "repeatability", "reproducibility", "variance components",
+            "quality documentation", "procurement",
+        ],
+        "related": [
+            {"identifier": "https://helixgmppeptides.com/coa-guide",
+             "relation": "isdocumentedby",
+             "resource_type": {"id": "publication-other"}},
+            {"identifier": "https://helixgmppeptides.com/blog/tirzepatide-hplc-purity-research-cross-lab-data",
+             "relation": "isdocumentedby",
+             "resource_type": {"id": "publication-other"}},
+        ],
+        "notes": (
+            "All values are computations on stated inputs; see README formulas. The two "
+            "laboratory results are illustrative numbers and no measured result is included."
+        ),
+        "version": "1.0",
+        "dir": "method-transfer",
+    },
 }
 
 

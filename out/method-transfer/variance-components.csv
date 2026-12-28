@@ -1,0 +1,10 @@
+s_r,s_L,s_R,pct_variance_from_lab,repeatability_limit_2.8sr,reproducibility_limit_2.8sR,reading
+0.30,0.10,0.3162,10.0,0.84,0.885,method_dominated
+0.30,0.30,0.4243,50.0,0.84,1.188,lab_dominated
+0.30,0.60,0.6708,80.0,0.84,1.878,lab_dominated
+0.45,0.10,0.461,4.71,1.26,1.291,method_dominated
+0.45,0.30,0.5408,30.77,1.26,1.514,method_dominated
+0.45,0.60,0.75,64.0,1.26,2.1,lab_dominated
+0.60,0.10,0.6083,2.7,1.68,1.703,method_dominated
+0.60,0.30,0.6708,20.0,1.68,1.878,method_dominated
+0.60,0.60,0.8485,50.0,1.68,2.376,lab_dominated

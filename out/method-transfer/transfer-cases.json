@@ -1,0 +1,283 @@
+{
+  "generated": "2026-12-28",
+  "cases": [
+    {
+      "id": "MT-01",
+      "kind": "mean",
+      "scenario": "Lab B mean 0.38 below Lab A at 99.12 vs 98.74, s 0.42/0.61, n=6, delta declared 1.0, spec 95.0-105.0",
+      "inputs": {
+        "m1": 99.12,
+        "s1": 0.42,
+        "n1": 6,
+        "m2": 98.74,
+        "s2": 0.61,
+        "n2": 6,
+        "delta": 1.0,
+        "spec_lo": 95.0,
+        "spec_hi": 105.0
+      },
+      "expect": "query",
+      "computed": "query",
+      "detail": {
+        "reason": "equivalence_not_shown",
+        "ci_low": -0.2937,
+        "ci_high": 1.0537,
+        "delta": 1.0
+      }
+    },
+    {
+      "id": "MT-02",
+      "kind": "mean",
+      "scenario": "Same data, delta declared 1.2 (CI upper 1.054 fits)",
+      "inputs": {
+        "m1": 99.12,
+        "s1": 0.42,
+        "n1": 6,
+        "m2": 98.74,
+        "s2": 0.61,
+        "n2": 6,
+        "delta": 1.2,
+        "spec_lo": 95.0,
+        "spec_hi": 105.0
+      },
+      "expect": "consistent",
+      "computed": "consistent",
+      "detail": {
+        "reason": "ci_within_delta",
+        "ci_low": -0.2937,
+        "ci_high": 1.0537,
+        "delta": 1.2
+      }
+    },
+    {
+      "id": "MT-03",
+      "kind": "mean",
+      "scenario": "Identical means, delta 0.5, n=6, s=0.42/0.61 -> CI half 0.674 larger than delta, equivalence cannot be shown",
+      "inputs": {
+        "m1": 99.12,
+        "s1": 0.42,
+        "n1": 6,
+        "m2": 99.12,
+        "s2": 0.61,
+        "n2": 6,
+        "delta": 0.5,
+        "spec_lo": 95.0,
+        "spec_hi": 105.0
+      },
+      "expect": "query",
+      "computed": "query",
+      "detail": {
+        "reason": "equivalence_not_shown",
+        "ci_low": -0.6737,
+        "ci_high": 0.6737,
+        "delta": 0.5
+      }
+    },
+    {
+      "id": "MT-04",
+      "kind": "mean",
+      "scenario": "Lab B mean 98.90 at s 0.42/0.61 n=6, delta 1.0: diff 0.22, CI (-0.45, 0.89) inside delta",
+      "inputs": {
+        "m1": 99.12,
+        "s1": 0.42,
+        "n1": 6,
+        "m2": 98.9,
+        "s2": 0.61,
+        "n2": 6,
+        "delta": 1.0,
+        "spec_lo": 95.0,
+        "spec_hi": 105.0
+      },
+      "expect": "consistent",
+      "computed": "consistent",
+      "detail": {
+        "reason": "ci_within_delta",
+        "ci_low": -0.4537,
+        "ci_high": 0.8937,
+        "delta": 1.0
+      }
+    },
+    {
+      "id": "MT-05",
+      "kind": "mean",
+      "scenario": "Lab B mean 93.5 outside the 95.0-105.0 spec, delta 1.0",
+      "inputs": {
+        "m1": 99.12,
+        "s1": 0.42,
+        "n1": 6,
+        "m2": 93.5,
+        "s2": 0.61,
+        "n2": 6,
+        "delta": 1.0,
+        "spec_lo": 95.0,
+        "spec_hi": 105.0
+      },
+      "expect": "blocked",
+      "computed": "blocked",
+      "detail": {
+        "reason": "result_outside_spec"
+      }
+    },
+    {
+      "id": "MT-06",
+      "kind": "mean",
+      "scenario": "Precision mismatch: s 0.30 vs 0.85, F 8.03 > 5.05, means close (99.12 vs 99.0) and delta 1.0",
+      "inputs": {
+        "m1": 99.12,
+        "s1": 0.3,
+        "n1": 6,
+        "m2": 99.0,
+        "s2": 0.85,
+        "n2": 6,
+        "delta": 1.0,
+        "spec_lo": 95.0,
+        "spec_hi": 105.0
+      },
+      "expect": "query",
+      "computed": "query",
+      "detail": {
+        "reason": "precision_mismatch",
+        "f": 8.0278,
+        "f_crit": 5.0503
+      }
+    },
+    {
+      "id": "MT-07",
+      "kind": "equivalence_n",
+      "scenario": "sigma 0.53, delta 0.5, only 6 per lab; needs 23 per lab at 80 % power",
+      "inputs": {
+        "sigma": 0.53,
+        "delta": 0.5,
+        "n": 6
+      },
+      "expect": "query",
+      "computed": "query",
+      "detail": {
+        "reason": "n_below_requirement",
+        "n_needed_80pct": 14,
+        "n": 6
+      }
+    },
+    {
+      "id": "MT-08",
+      "kind": "equivalence_n",
+      "scenario": "sigma 0.53, delta 2.0, 6 per lab: needs 2",
+      "inputs": {
+        "sigma": 0.53,
+        "delta": 2.0,
+        "n": 6
+      },
+      "expect": "consistent",
+      "computed": "consistent",
+      "detail": {
+        "reason": "n_sufficient",
+        "n_needed_80pct": 1,
+        "n": 6
+      }
+    },
+    {
+      "id": "MT-09",
+      "kind": "variance_split",
+      "scenario": "s_r 0.45, s_L 0.60 -> 64 % of variance is the laboratory",
+      "inputs": {
+        "sr": 0.45,
+        "sL": 0.6
+      },
+      "expect": "query",
+      "computed": "query",
+      "detail": {
+        "reason": "lab_dominated_variance",
+        "pct_lab": 64.0,
+        "s_R": 0.75
+      }
+    },
+    {
+      "id": "MT-10",
+      "kind": "variance_split",
+      "scenario": "s_r 0.45, s_L 0.10 -> 4.7 % lab variance",
+      "inputs": {
+        "sr": 0.45,
+        "sL": 0.1
+      },
+      "expect": "consistent",
+      "computed": "consistent",
+      "detail": {
+        "reason": "method_dominated_variance",
+        "pct_lab": 4.71,
+        "s_R": 0.461
+      }
+    },
+    {
+      "id": "MT-11",
+      "kind": "prediction",
+      "scenario": "Lab A mean 99.12, s 0.53, n=6; single check result 97.5 sits below the PI low 97.65",
+      "inputs": {
+        "mean": 99.12,
+        "s": 0.53,
+        "n": 6,
+        "check": 97.5
+      },
+      "expect": "query",
+      "computed": "query",
+      "detail": {
+        "reason": "check_outside_prediction_interval",
+        "pi_low": 97.6484,
+        "pi_high": 100.5916
+      }
+    },
+    {
+      "id": "MT-12",
+      "kind": "prediction",
+      "scenario": "Same Lab A; single check result 98.4 inside the PI",
+      "inputs": {
+        "mean": 99.12,
+        "s": 0.53,
+        "n": 6,
+        "check": 98.4
+      },
+      "expect": "consistent",
+      "computed": "consistent",
+      "detail": {
+        "reason": "check_inside_prediction_interval",
+        "pi_low": 97.6484,
+        "pi_high": 100.5916
+      }
+    },
+    {
+      "id": "MT-13",
+      "kind": "rounding",
+      "scenario": "diff 0.38 reported to one decimal as 0.4 against delta 0.4: rounding alone crosses the limit",
+      "inputs": {
+        "diff": 0.38,
+        "digits": 1,
+        "delta": 0.4
+      },
+      "expect": "query",
+      "computed": "query",
+      "detail": {
+        "reason": "rounding_crosses_delta",
+        "rounded": 0.4,
+        "raw": 0.38,
+        "delta": 0.4
+      }
+    },
+    {
+      "id": "MT-14",
+      "kind": "rounding",
+      "scenario": "diff 0.34 reported to one decimal as 0.3 against delta 0.4",
+      "inputs": {
+        "diff": 0.34,
+        "digits": 1,
+        "delta": 0.4
+      },
+      "expect": "consistent",
+      "computed": "consistent",
+      "detail": {
+        "reason": "rounding_does_not_cross",
+        "rounded": 0.3,
+        "raw": 0.34,
+        "delta": 0.4
+      }
+    }
+  ]
+}
